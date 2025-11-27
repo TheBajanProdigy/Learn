@@ -1,0 +1,141 @@
+[2025-11-27T00:49:39.835Z] [INFO] Booting Windows AI Operator...
+[2025-11-27T00:49:39.836Z] [INFO] SafetyManager: Kill switch and watchdog initialized.
+[2025-11-27T00:49:39.837Z] [INFO] Agent started in mode="training", simulation="true"
+[2025-11-27T00:49:39.888Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:49:42.106Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1260,"y":10,"reason":"Click the close button on the terminal window to close the current terminal session."}
+[2025-11-27T00:49:42.106Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the close button on the terminal window to close the current terminal session.","x":1260,"y":10}
+[2025-11-27T00:49:42.110Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the close button on the terminal window to close the current terminal session.","x":1260,"y":10}
+[2025-11-27T00:49:42.111Z] [INFO] [SIMULATION] mouse_click at (1360,110)
+[2025-11-27T00:49:42.964Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:49:44.688Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":40,"y":360,"reason":"Click the scroll bar to scroll down the left panel to see more options or content."}
+[2025-11-27T00:49:44.689Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the scroll bar to scroll down the left panel to see more options or content.","x":40,"y":360}
+[2025-11-27T00:49:44.691Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the scroll bar to scroll down the left panel to see more options or content.","x":40,"y":360}
+[2025-11-27T00:49:44.692Z] [INFO] [SIMULATION] mouse_click at (140,460)
+[2025-11-27T00:49:45.543Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:49:47.041Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":740,"y1":460,"x2":740,"y2":300,"reason":"Scroll up the content area to reveal more of the text for better context."}
+[2025-11-27T00:49:47.042Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up the content area to reveal more of the text for better context.","x1":740,"y1":460,"x2":740,"y2":300}
+[2025-11-27T00:49:47.044Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up the content area to reveal more of the text for better context.","x1":740,"y1":460,"x2":740,"y2":300}
+[2025-11-27T00:49:47.044Z] [INFO] [SIMULATION] mouse_drag from (840,560) to (840,400)
+[2025-11-27T00:49:47.898Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:49:49.604Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":740,"y1":300,"x2":740,"y2":100,"reason":"Scroll up the content area to reveal more of the text for better context."}
+[2025-11-27T00:49:49.605Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up the content area to reveal more of the text for better context.","x1":740,"y1":300,"x2":740,"y2":100}
+[2025-11-27T00:49:49.605Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up the content area to reveal more of the text for better context.","x1":740,"y1":300,"x2":740,"y2":100}
+[2025-11-27T00:49:49.605Z] [INFO] [SIMULATION] mouse_drag from (840,400) to (840,200)
+[2025-11-27T00:49:50.475Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:49:52.091Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":260,"reason":"Scroll up to reveal more content above for better context."}
+[2025-11-27T00:49:52.091Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above for better context.","x1":640,"y1":360,"x2":640,"y2":260}
+[2025-11-27T00:49:52.093Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above for better context.","x1":640,"y1":360,"x2":640,"y2":260}
+[2025-11-27T00:49:52.094Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,360)
+[2025-11-27T00:49:52.948Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:49:56.879Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":300,"x2":640,"y2":200,"reason":"Scroll up to reveal the top part of the document for more context."}
+[2025-11-27T00:49:56.879Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the document for more context.","x1":640,"y1":300,"x2":640,"y2":200}
+[2025-11-27T00:49:56.879Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the document for more context.","x1":640,"y1":300,"x2":640,"y2":200}
+[2025-11-27T00:49:56.880Z] [INFO] [SIMULATION] mouse_drag from (740,400) to (740,300)
+[2025-11-27T00:49:57.772Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:49:59.949Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":200,"x2":640,"y2":100,"reason":"Scroll up more to reveal the top part of the document for full context."}
+[2025-11-27T00:49:59.949Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up more to reveal the top part of the document for full context.","x1":640,"y1":200,"x2":640,"y2":100}
+[2025-11-27T00:49:59.950Z] [INFO] [SIMULATION] mouse_drag from (740,300) to (740,200)
+[2025-11-27T00:49:59.950Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up more to reveal the top part of the document for full context.","x1":640,"y1":200,"x2":640,"y2":100}
+[2025-11-27T00:50:00.853Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:02.263Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":200,"x2":640,"y2":100,"reason":"Scroll up more to reveal the full content of the document for complete context."}
+[2025-11-27T00:50:02.263Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up more to reveal the full content of the document for complete context.","x1":640,"y1":200,"x2":640,"y2":100}
+[2025-11-27T00:50:02.263Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up more to reveal the full content of the document for complete context.","x1":640,"y1":200,"x2":640,"y2":100}
+[2025-11-27T00:50:02.264Z] [INFO] [SIMULATION] mouse_drag from (740,300) to (740,200)
+[2025-11-27T00:50:03.170Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:05.741Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up more to reveal the rest of the content for full context."}
+[2025-11-27T00:50:05.741Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up more to reveal the rest of the content for full context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:50:05.742Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up more to reveal the rest of the content for full context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:50:05.742Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:50:06.652Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:08.253Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":300,"reason":"Scroll up slightly to reveal more content above the visible text for better context."}
+[2025-11-27T00:50:08.253Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":300}
+[2025-11-27T00:50:08.254Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":300}
+[2025-11-27T00:50:08.255Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,400)
+[2025-11-27T00:50:09.147Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:11.187Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up more to reveal the content above the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:50:11.187Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up more to reveal the content above the visible text for better context."}
+[2025-11-27T00:50:11.188Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up more to reveal the content above the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:50:11.189Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:50:12.124Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:14.391Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":300,"x2":640,"y2":150,"reason":"Scroll up more to reveal the full content of the document for complete context."}
+[2025-11-27T00:50:14.391Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up more to reveal the full content of the document for complete context.","x1":640,"y1":300,"x2":640,"y2":150}
+[2025-11-27T00:50:14.400Z] [INFO] [SIMULATION] mouse_drag from (740,400) to (740,250)
+[2025-11-27T00:50:14.395Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up more to reveal the full content of the document for complete context.","x1":640,"y1":300,"x2":640,"y2":150}
+[2025-11-27T00:50:15.352Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:16.776Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":300,"x2":640,"y2":100,"reason":"Scroll up more to reveal the full content of the code snippet and explanation for better context."}
+[2025-11-27T00:50:16.776Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up more to reveal the full content of the code snippet and explanation for better context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:50:16.776Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up more to reveal the full content of the code snippet and explanation for better context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:50:16.776Z] [INFO] [SIMULATION] mouse_drag from (740,400) to (740,200)
+[2025-11-27T00:50:17.708Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:19.265Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":300,"x2":640,"y2":200,"reason":"Scroll up more to reveal the full code snippet and explanation for better context."}
+[2025-11-27T00:50:19.265Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up more to reveal the full code snippet and explanation for better context.","x1":640,"y1":300,"x2":640,"y2":200}
+[2025-11-27T00:50:19.266Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up more to reveal the full code snippet and explanation for better context.","x1":640,"y1":300,"x2":640,"y2":200}
+[2025-11-27T00:50:19.266Z] [INFO] [SIMULATION] mouse_drag from (740,400) to (740,300)
+[2025-11-27T00:50:20.290Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:21.998Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":300,"x2":640,"y2":100,"reason":"Scroll up more to reveal the full code snippet and explanation for better context."}
+[2025-11-27T00:50:21.999Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up more to reveal the full code snippet and explanation for better context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:50:21.999Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up more to reveal the full code snippet and explanation for better context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:50:22.000Z] [INFO] [SIMULATION] mouse_drag from (740,400) to (740,200)
+[2025-11-27T00:50:23.032Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:25.023Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":300,"reason":"Scroll up slightly to reveal more content above the visible text for better context."}
+[2025-11-27T00:50:25.023Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the visible text for better context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:50:25.024Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the visible text for better context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:50:25.024Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,400)
+[2025-11-27T00:50:26.060Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:30.476Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":300,"reason":"Scroll up slightly to reveal the rest of the code snippet and explanation for better context."}
+[2025-11-27T00:50:30.477Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal the rest of the code snippet and explanation for better context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:50:30.478Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal the rest of the code snippet and explanation for better context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:50:30.479Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,400)
+[2025-11-27T00:50:31.467Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:33.447Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":260,"reason":"Scroll up slightly to reveal more content above the visible text for better context."}
+[2025-11-27T00:50:33.448Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":260}
+[2025-11-27T00:50:33.447Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":260}
+[2025-11-27T00:50:33.448Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,360)
+[2025-11-27T00:50:34.478Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:36.744Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up slightly to reveal the rest of the code snippet and explanation for better context."}
+[2025-11-27T00:50:36.744Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal the rest of the code snippet and explanation for better context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:50:36.746Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:50:36.745Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal the rest of the code snippet and explanation for better context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:50:37.769Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:39.416Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":300,"reason":"Scroll up slightly to reveal the rest of the content below the visible text for better context."}
+[2025-11-27T00:50:39.417Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal the rest of the content below the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":300}
+[2025-11-27T00:50:39.417Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal the rest of the content below the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":300}
+[2025-11-27T00:50:39.418Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,400)
+[2025-11-27T00:50:40.473Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:42.786Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":300,"reason":"Scroll up slightly to reveal the rest of the content below the visible text for better context."}
+[2025-11-27T00:50:42.786Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal the rest of the content below the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":300}
+[2025-11-27T00:50:42.787Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal the rest of the content below the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":300}
+[2025-11-27T00:50:42.787Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,400)
+[2025-11-27T00:50:43.868Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:46.064Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up slightly to reveal the rest of the content below the visible text for better context."}
+[2025-11-27T00:50:46.064Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal the rest of the content below the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:50:46.065Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal the rest of the content below the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:50:46.065Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:50:47.102Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:48.487Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":300,"reason":"Scroll up slightly to reveal more content above the visible text for better context."}
+[2025-11-27T00:50:48.487Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":300}
+[2025-11-27T00:50:48.488Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":300}
+[2025-11-27T00:50:48.488Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,400)
+[2025-11-27T00:50:49.536Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:50.859Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up slightly to reveal more content above the visible text for better context."}
+[2025-11-27T00:50:50.859Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:50:50.860Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:50:50.861Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:50:51.880Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:53.466Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly more to reveal the rest of the code snippet and explanation for better context.","x1":640,"y1":360,"x2":640,"y2":260}
+[2025-11-27T00:50:53.466Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":260,"reason":"Scroll up slightly more to reveal the rest of the code snippet and explanation for better context."}
+[2025-11-27T00:50:53.466Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly more to reveal the rest of the code snippet and explanation for better context.","x1":640,"y1":360,"x2":640,"y2":260}
+[2025-11-27T00:50:53.471Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,360)
+[2025-11-27T00:50:54.564Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:55.915Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":300,"reason":"Scroll up slightly to reveal the rest of the code snippet and explanation for better context."}
+[2025-11-27T00:50:55.916Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal the rest of the code snippet and explanation for better context.","x1":640,"y1":360,"x2":640,"y2":300}
+[2025-11-27T00:50:55.916Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,400)
+[2025-11-27T00:50:55.916Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal the rest of the code snippet and explanation for better context.","x1":640,"y1":360,"x2":640,"y2":300}
+[2025-11-27T00:50:56.791Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:50:57.574Z] [WARN] Received SIGINT, shutting down...
+[2025-11-27T00:50:57.575Z] [ERROR] KILL SWITCH ACTIVATED: SIGINT
+[2025-11-27T00:50:58.228Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":300,"reason":"Scroll up slightly to reveal more content above the visible text for better context."}
+[2025-11-27T00:50:58.228Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the visible text for better context.","x1":640,"y1":360,"x2":640,"y2":300}
+[2025-11-27T00:50:58.229Z] [WARN] applyAction called but system is killed.
+[2025-11-27T00:50:59.037Z] [INFO] Agent main loop exited. Killed=true, Panic=false
+[2025-11-27T00:50:59.038Z] [INFO] Agent stopped.

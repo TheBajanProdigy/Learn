@@ -1,0 +1,47 @@
+[2025-11-27T10:23:31.902Z] [INFO] Workspace: x=0, y=0, width=1920, height=1200
+[2025-11-27T10:23:31.901Z] [INFO] Booting Windows AI Operator...
+[2025-11-27T10:23:31.906Z] [INFO] SafetyManager: Kill switch and watchdog initialized.
+[2025-11-27T10:23:31.907Z] [INFO] Goal UI listening at http://localhost:3001
+[2025-11-27T10:23:31.908Z] [INFO] Agent started in mode="control", simulation="false"
+[2025-11-27T10:23:31.908Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:23:32.466Z] [INFO] Workspace: 1920x1200 (highlighted once)
+[2025-11-27T10:23:32.705Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:23:39.215Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_click",
+  "x": 1075,
+  "y": 720,
+  "reason": "Click the 'Connect' button on the Remote Desktop Connection window to initiate the connection."
+}
+[2025-11-27T10:23:39.216Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Connect' button on the Remote Desktop Connection window to initiate the connection.","x":1075,"y":720}
+[2025-11-27T10:23:39.217Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Connect' button on the Remote Desktop Connection window to initiate the connection.","x":1075,"y":720}
+[2025-11-27T10:23:39.216Z] [DEBUG] LLM decided action: {"action":"mouse_click","reason":"Click the 'Connect' button on the Remote Desktop Connection window to initiate the connection.","x":1075,"y":720}
+[2025-11-27T10:23:39.217Z] [INFO] [EXECUTE] mouse_click at (1075,720)
+[2025-11-27T10:23:40.266Z] [INFO] wait 100ms
+[2025-11-27T10:23:40.566Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:23:40.566Z] [WARN] Cursor templates directory not found: C:\Users\Timothy Best\source\repos\Learn\Learn\cursors. Cursor detection will be disabled until you add templates.
+[2025-11-27T10:23:41.369Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:23:41.538Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:23:46.539Z] [DEBUG] Raw LLM content: {
+  "action": "wait",
+  "ms": 2000,
+  "reason": "Waiting for the Remote Desktop Connection to establish after clicking 'Connect'."
+}
+[2025-11-27T10:23:46.539Z] [DEBUG] Validated action from LLM: {"action":"wait","reason":"Waiting for the Remote Desktop Connection to establish after clicking 'Connect'.","ms":2000}
+[2025-11-27T10:23:46.541Z] [INFO] Applying action: {"action":"wait","reason":"Waiting for the Remote Desktop Connection to establish after clicking 'Connect'.","ms":2000}
+[2025-11-27T10:23:46.539Z] [DEBUG] LLM decided action: {"action":"wait","reason":"Waiting for the Remote Desktop Connection to establish after clicking 'Connect'.","ms":2000}
+[2025-11-27T10:23:47.355Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:23:47.564Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:23:50.531Z] [WARN] Received SIGINT, shutting down...
+[2025-11-27T10:23:50.531Z] [ERROR] KILL SWITCH ACTIVATED: SIGINT
+[2025-11-27T10:23:53.260Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_click",
+  "x": 1050,
+  "y": 650,
+  "reason": "Click the 'Connect' button again on the Remote Desktop Connection window to retry the connection as it appears the previous attempt did not proceed."
+}
+[2025-11-27T10:23:53.260Z] [DEBUG] LLM decided action: {"action":"mouse_click","reason":"Click the 'Connect' button again on the Remote Desktop Connection window to retry the connection as it appears the previous attempt did not proceed.","x":1050,"y":650}
+[2025-11-27T10:23:53.260Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Connect' button again on the Remote Desktop Connection window to retry the connection as it appears the previous attempt did not proceed.","x":1050,"y":650}
+[2025-11-27T10:23:53.260Z] [WARN] applyAction called but system is killed.
+[2025-11-27T10:23:54.067Z] [INFO] Agent main loop exited. Killed=true, Panic=false
+[2025-11-27T10:23:54.068Z] [INFO] Agent stopped.
+[2025-11-27T10:38:47.415Z] [INFO] Updated agent goal: Open notepad and type hello world and stop. 

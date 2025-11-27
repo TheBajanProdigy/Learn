@@ -1,0 +1,4 @@
+[2025-11-27T00:39:22.221Z] [INFO] Booting Windows AI Operator...
+[2025-11-27T00:39:22.222Z] [INFO] SafetyManager: Kill switch and watchdog initialized.
+[2025-11-27T00:39:22.225Z] [INFO] Agent started in mode="training", simulation="true"
+[2025-11-27T00:39:22.301Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().

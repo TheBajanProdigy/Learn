@@ -1,0 +1,24 @@
+[2025-11-27T00:57:35.303Z] [INFO] Booting Windows AI Operator...
+[2025-11-27T00:57:35.305Z] [INFO] SafetyManager: Kill switch and watchdog initialized.
+[2025-11-27T00:57:35.307Z] [INFO] Agent started in mode="control", simulation="false"
+[2025-11-27T00:57:35.409Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T00:57:37.860Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":100,"y":1050,"reason":"Click the scroll down arrow to see more content below the visible area."}
+[2025-11-27T00:57:37.860Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the scroll down arrow to see more content below the visible area.","x":100,"y":1050}
+[2025-11-27T00:57:37.861Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the scroll down arrow to see more content below the visible area.","x":100,"y":1050}
+[2025-11-27T00:57:37.861Z] [INFO] [EXECUTE] mouse_click at (100,1050)
+[2025-11-27T00:57:42.987Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T00:57:46.534Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":960,"y":1015,"reason":"Click the downward arrow to scroll down and reveal more content below the visible area."}
+[2025-11-27T00:57:46.534Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the downward arrow to scroll down and reveal more content below the visible area.","x":960,"y":1015}
+[2025-11-27T00:57:46.535Z] [INFO] [EXECUTE] mouse_click at (960,1015)
+[2025-11-27T00:57:46.535Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the downward arrow to scroll down and reveal more content below the visible area.","x":960,"y":1015}
+[2025-11-27T00:57:48.820Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T00:57:51.065Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1054,"y":1017,"reason":"Click the Notepad icon on the taskbar to open the log file in Notepad."}
+[2025-11-27T00:57:51.066Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the Notepad icon on the taskbar to open the log file in Notepad.","x":1054,"y":1017}
+[2025-11-27T00:57:51.065Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the Notepad icon on the taskbar to open the log file in Notepad.","x":1054,"y":1017}
+[2025-11-27T00:57:51.066Z] [INFO] [EXECUTE] mouse_click at (1054,1017)
+[2025-11-27T00:57:52.238Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T00:57:54.108Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click inside the Notepad window to focus it and view the log file content.","x":960,"y":540}
+[2025-11-27T00:57:54.108Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":960,"y":540,"reason":"Click inside the Notepad window to focus it and view the log file content."}
+[2025-11-27T00:57:54.108Z] [INFO] [EXECUTE] mouse_click at (960,540)
+[2025-11-27T00:57:54.108Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click inside the Notepad window to focus it and view the log file content.","x":960,"y":540}
+[2025-11-27T00:57:55.858Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}

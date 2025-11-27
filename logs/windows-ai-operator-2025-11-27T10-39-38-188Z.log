@@ -1,0 +1,195 @@
+[2025-11-27T10:39:38.558Z] [INFO] Booting Windows AI Operator...
+[2025-11-27T10:39:38.559Z] [INFO] Workspace: x=0, y=0, width=1920, height=1200
+[2025-11-27T10:39:38.564Z] [INFO] SafetyManager: Kill switch and watchdog initialized.
+[2025-11-27T10:39:38.564Z] [INFO] Goal UI listening at http://localhost:3001
+[2025-11-27T10:39:38.566Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:39:38.566Z] [INFO] Agent started in mode="control", simulation="false"
+[2025-11-27T10:39:39.095Z] [INFO] Workspace: 1920x1200 (highlighted once)
+[2025-11-27T10:39:39.175Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:39:43.274Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 50,
+  "y": 50,
+  "reason": "Move mouse to top-left corner to start exploring the screen safely."
+}
+[2025-11-27T10:39:43.274Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to top-left corner to start exploring the screen safely.","x":50,"y":50}
+[2025-11-27T10:39:43.274Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to top-left corner to start exploring the screen safely.","x":50,"y":50}
+[2025-11-27T10:39:43.274Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to top-left corner to start exploring the screen safely.","x":50,"y":50}
+[2025-11-27T10:39:43.275Z] [INFO] [EXECUTE] mouse_move to (50,50)
+[2025-11-27T10:39:47.957Z] [INFO] wait 100ms
+[2025-11-27T10:39:48.145Z] [INFO] Loaded cursor template "arrow.png" (64x61)
+[2025-11-27T10:39:56.631Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:39:57.433Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:39:57.511Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:39:59.728Z] [DEBUG] Raw LLM content: {"action":"mouse_move","x":100,"y":50,"reason":"Move mouse to the menu bar area to explore available options safely."}
+[2025-11-27T10:39:59.728Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the menu bar area to explore available options safely.","x":100,"y":50}
+[2025-11-27T10:39:59.728Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the menu bar area to explore available options safely.","x":100,"y":50}
+[2025-11-27T10:39:59.729Z] [INFO] [EXECUTE] mouse_move to (100,50)
+[2025-11-27T10:39:59.728Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the menu bar area to explore available options safely.","x":100,"y":50}
+[2025-11-27T10:39:59.823Z] [INFO] wait 100ms
+[2025-11-27T10:40:07.846Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:40:08.655Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:40:08.713Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:40:10.458Z] [DEBUG] Raw LLM content: {"action":"mouse_move","x":40,"y":50,"reason":"Move mouse to the 'File' menu to explore options safely."}
+[2025-11-27T10:40:10.458Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the 'File' menu to explore options safely.","x":40,"y":50}
+[2025-11-27T10:40:10.459Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the 'File' menu to explore options safely.","x":40,"y":50}
+[2025-11-27T10:40:10.459Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the 'File' menu to explore options safely.","x":40,"y":50}
+[2025-11-27T10:40:10.460Z] [INFO] [EXECUTE] mouse_move to (40,50)
+[2025-11-27T10:40:10.677Z] [INFO] wait 100ms
+[2025-11-27T10:40:18.741Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:40:19.542Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:40:19.626Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:40:21.465Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_click",
+  "x": 35,
+  "y": 45,
+  "reason": "Click on the 'File' menu to safely explore its options."
+}
+[2025-11-27T10:40:21.465Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click on the 'File' menu to safely explore its options.","x":35,"y":45}
+[2025-11-27T10:40:21.466Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click on the 'File' menu to safely explore its options.","x":35,"y":45}
+[2025-11-27T10:40:21.466Z] [DEBUG] LLM decided action: {"action":"mouse_click","reason":"Click on the 'File' menu to safely explore its options.","x":35,"y":45}
+[2025-11-27T10:40:21.467Z] [INFO] [EXECUTE] mouse_click at (35,45)
+[2025-11-27T10:40:21.636Z] [INFO] wait 100ms
+[2025-11-27T10:40:30.423Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:40:31.229Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:40:31.329Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:40:33.121Z] [DEBUG] Raw LLM content: {"action":"mouse_move","x":40,"y":120,"reason":"Move mouse to the 'Edit' menu to explore its options safely after opening the 'File' menu."}
+[2025-11-27T10:40:33.121Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the 'Edit' menu to explore its options safely after opening the 'File' menu.","x":40,"y":120}
+[2025-11-27T10:40:33.121Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the 'Edit' menu to explore its options safely after opening the 'File' menu.","x":40,"y":120}
+[2025-11-27T10:40:33.122Z] [INFO] [EXECUTE] mouse_move to (40,120)
+[2025-11-27T10:40:33.121Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the 'Edit' menu to explore its options safely after opening the 'File' menu.","x":40,"y":120}
+[2025-11-27T10:40:33.289Z] [INFO] wait 100ms
+[2025-11-27T10:40:42.339Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:40:43.146Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:40:43.227Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:40:45.428Z] [DEBUG] Raw LLM content: {"action":"mouse_move","x":60,"y":45,"reason":"Move mouse to the 'Edit' menu to explore its options safely after opening the 'File' menu."}
+[2025-11-27T10:40:45.428Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the 'Edit' menu to explore its options safely after opening the 'File' menu.","x":60,"y":45}
+[2025-11-27T10:40:45.428Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the 'Edit' menu to explore its options safely after opening the 'File' menu.","x":60,"y":45}
+[2025-11-27T10:40:45.428Z] [INFO] [EXECUTE] mouse_move to (60,45)
+[2025-11-27T10:40:45.428Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the 'Edit' menu to explore its options safely after opening the 'File' menu.","x":60,"y":45}
+[2025-11-27T10:40:45.579Z] [INFO] wait 100ms
+[2025-11-27T10:40:54.618Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:40:55.425Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:40:55.522Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:40:57.470Z] [DEBUG] Raw LLM content: {"action":"mouse_move","x":110,"y":70,"reason":"Move mouse to the 'View' menu to explore its options safely after opening the 'Edit' menu."}
+[2025-11-27T10:40:57.470Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the 'View' menu to explore its options safely after opening the 'Edit' menu.","x":110,"y":70}
+[2025-11-27T10:40:57.470Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the 'View' menu to explore its options safely after opening the 'Edit' menu.","x":110,"y":70}
+[2025-11-27T10:40:57.471Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the 'View' menu to explore its options safely after opening the 'Edit' menu.","x":110,"y":70}
+[2025-11-27T10:40:57.471Z] [INFO] [EXECUTE] mouse_move to (110,70)
+[2025-11-27T10:40:57.580Z] [INFO] wait 100ms
+[2025-11-27T10:41:06.645Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:41:07.456Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:41:07.567Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:41:09.624Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 100,
+  "y": 60,
+  "reason": "Move mouse to the 'View' menu to explore its options safely."
+}
+[2025-11-27T10:41:09.624Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the 'View' menu to explore its options safely.","x":100,"y":60}
+[2025-11-27T10:41:09.624Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the 'View' menu to explore its options safely.","x":100,"y":60}
+[2025-11-27T10:41:09.624Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the 'View' menu to explore its options safely.","x":100,"y":60}
+[2025-11-27T10:41:09.625Z] [INFO] [EXECUTE] mouse_move to (100,60)
+[2025-11-27T10:41:09.653Z] [INFO] wait 100ms
+[2025-11-27T10:41:19.535Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:41:20.340Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:41:20.447Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:41:22.129Z] [DEBUG] Raw LLM content: {"action":"mouse_move","x":100,"y":120,"reason":"Move mouse to the 'Undo' option in the 'Edit' menu to explore it safely."}
+[2025-11-27T10:41:22.129Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the 'Undo' option in the 'Edit' menu to explore it safely.","x":100,"y":120}
+[2025-11-27T10:41:22.129Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the 'Undo' option in the 'Edit' menu to explore it safely.","x":100,"y":120}
+[2025-11-27T10:41:22.130Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the 'Undo' option in the 'Edit' menu to explore it safely.","x":100,"y":120}
+[2025-11-27T10:41:22.130Z] [INFO] [EXECUTE] mouse_move to (100,120)
+[2025-11-27T10:41:22.254Z] [INFO] wait 100ms
+[2025-11-27T10:41:31.313Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:41:32.118Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:41:32.204Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:41:34.334Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 100,
+  "y": 110,
+  "reason": "Move mouse to the next visible option 'Cut' in the 'Edit' menu to explore it safely."
+}
+[2025-11-27T10:41:34.335Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the next visible option 'Cut' in the 'Edit' menu to explore it safely.","x":100,"y":110}
+[2025-11-27T10:41:34.334Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the next visible option 'Cut' in the 'Edit' menu to explore it safely.","x":100,"y":110}
+[2025-11-27T10:41:34.335Z] [INFO] [EXECUTE] mouse_move to (100,110)
+[2025-11-27T10:41:34.334Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the next visible option 'Cut' in the 'Edit' menu to explore it safely.","x":100,"y":110}
+[2025-11-27T10:41:34.373Z] [INFO] wait 100ms
+[2025-11-27T10:41:43.448Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:41:44.252Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:41:44.313Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:41:46.661Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 100,
+  "y": 130,
+  "reason": "Move mouse to the 'Copy' option in the 'Edit' menu to explore it safely."
+}
+[2025-11-27T10:41:46.662Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the 'Copy' option in the 'Edit' menu to explore it safely.","x":100,"y":130}
+[2025-11-27T10:41:46.662Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the 'Copy' option in the 'Edit' menu to explore it safely.","x":100,"y":130}
+[2025-11-27T10:41:46.662Z] [INFO] [EXECUTE] mouse_move to (100,130)
+[2025-11-27T10:41:46.662Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the 'Copy' option in the 'Edit' menu to explore it safely.","x":100,"y":130}
+[2025-11-27T10:41:46.711Z] [INFO] wait 100ms
+[2025-11-27T10:41:55.800Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:41:56.609Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:41:56.695Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:41:58.390Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 90,
+  "y": 110,
+  "reason": "Move mouse to the 'Paste' option in the 'Edit' menu to explore it safely."
+}
+[2025-11-27T10:41:58.391Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the 'Paste' option in the 'Edit' menu to explore it safely.","x":90,"y":110}
+[2025-11-27T10:41:58.391Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the 'Paste' option in the 'Edit' menu to explore it safely.","x":90,"y":110}
+[2025-11-27T10:41:58.391Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the 'Paste' option in the 'Edit' menu to explore it safely.","x":90,"y":110}
+[2025-11-27T10:41:58.392Z] [INFO] [EXECUTE] mouse_move to (90,110)
+[2025-11-27T10:41:58.436Z] [INFO] wait 100ms
+[2025-11-27T10:42:07.539Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:42:08.353Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:42:08.422Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:42:10.865Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 100,
+  "y": 130,
+  "reason": "Move mouse to the 'Clear formatting' option in the 'Edit' menu to explore it safely."
+}
+[2025-11-27T10:42:10.865Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the 'Clear formatting' option in the 'Edit' menu to explore it safely.","x":100,"y":130}
+[2025-11-27T10:42:10.865Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the 'Clear formatting' option in the 'Edit' menu to explore it safely.","x":100,"y":130}
+[2025-11-27T10:42:10.865Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the 'Clear formatting' option in the 'Edit' menu to explore it safely.","x":100,"y":130}
+[2025-11-27T10:42:10.865Z] [INFO] [EXECUTE] mouse_move to (100,130)
+[2025-11-27T10:42:10.917Z] [INFO] wait 100ms
+[2025-11-27T10:42:20.004Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:42:20.806Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:42:20.887Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:42:23.185Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the 'Define with Bing' option in the 'Edit' menu to explore it safely.","x":100,"y":130}
+[2025-11-27T10:42:23.185Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the 'Define with Bing' option in the 'Edit' menu to explore it safely.","x":100,"y":130}
+[2025-11-27T10:42:23.185Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 100,
+  "y": 130,
+  "reason": "Move mouse to the 'Define with Bing' option in the 'Edit' menu to explore it safely."
+}
+[2025-11-27T10:42:23.186Z] [INFO] [EXECUTE] mouse_move to (100,130)
+[2025-11-27T10:42:23.185Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the 'Define with Bing' option in the 'Edit' menu to explore it safely.","x":100,"y":130}
+[2025-11-27T10:42:23.187Z] [INFO] wait 100ms
+[2025-11-27T10:42:32.316Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:42:33.124Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:42:33.217Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:42:34.991Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the next visible option 'Find' in the 'Edit' menu to explore it safely.","x":100,"y":110}
+[2025-11-27T10:42:34.991Z] [DEBUG] Raw LLM content: {"action":"mouse_move","x":100,"y":110,"reason":"Move mouse to the next visible option 'Find' in the 'Edit' menu to explore it safely."}
+[2025-11-27T10:42:34.991Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the next visible option 'Find' in the 'Edit' menu to explore it safely.","x":100,"y":110}
+[2025-11-27T10:42:34.992Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the next visible option 'Find' in the 'Edit' menu to explore it safely.","x":100,"y":110}
+[2025-11-27T10:42:34.992Z] [INFO] [EXECUTE] mouse_move to (100,110)
+[2025-11-27T10:42:35.092Z] [INFO] wait 100ms
+[2025-11-27T10:42:44.318Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:42:45.119Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:42:45.202Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:42:47.244Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 100,
+  "y": 120,
+  "reason": "Move mouse to the 'Find next' option in the 'Edit' menu to explore it safely."
+}
+[2025-11-27T10:42:47.244Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the 'Find next' option in the 'Edit' menu to explore it safely.","x":100,"y":120}
+[2025-11-27T10:42:47.245Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the 'Find next' option in the 'Edit' menu to explore it safely.","x":100,"y":120}
+[2025-11-27T10:42:47.245Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the 'Find next' option in the 'Edit' menu to explore it safely.","x":100,"y":120}
+[2025-11-27T10:42:47.245Z] [INFO] [EXECUTE] mouse_move to (100,120)
+[2025-11-27T10:42:47.288Z] [INFO] wait 100ms

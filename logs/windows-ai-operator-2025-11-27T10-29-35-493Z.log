@@ -1,0 +1,44 @@
+[2025-11-27T10:29:35.839Z] [INFO] Booting Windows AI Operator...
+[2025-11-27T10:29:35.839Z] [INFO] Workspace: x=0, y=0, width=1920, height=1200
+[2025-11-27T10:29:35.844Z] [INFO] SafetyManager: Kill switch and watchdog initialized.
+[2025-11-27T10:29:35.844Z] [INFO] Goal UI listening at http://localhost:3001
+[2025-11-27T10:29:35.846Z] [INFO] Agent started in mode="control", simulation="false"
+[2025-11-27T10:29:35.846Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:29:36.372Z] [INFO] Workspace: 1920x1200 (highlighted once)
+[2025-11-27T10:29:36.468Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:29:41.833Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 1300,
+  "y": 350,
+  "reason": "Move mouse to the Solution Explorer panel to explore the file structure and possibly open a file for more context."
+}
+[2025-11-27T10:29:41.834Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the Solution Explorer panel to explore the file structure and possibly open a file for more context.","x":1300,"y":350}
+[2025-11-27T10:29:41.834Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the Solution Explorer panel to explore the file structure and possibly open a file for more context.","x":1300,"y":350}
+[2025-11-27T10:29:41.834Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the Solution Explorer panel to explore the file structure and possibly open a file for more context.","x":1300,"y":350}
+[2025-11-27T10:29:41.835Z] [INFO] [EXECUTE] mouse_move to (1300,350)
+[2025-11-27T10:29:44.037Z] [INFO] wait 100ms
+[2025-11-27T10:29:44.358Z] [INFO] Loaded cursor template "arrow.png" (64x61)
+[2025-11-27T10:29:44.359Z] [ERROR] Error during cursor detection: Expected positive integer for width but received NaN of type number
+Error: Expected positive integer for width but received NaN of type number
+    at Object.invalidParameterError (C:\Users\Timothy Best\source\repos\Learn\Learn\node_modules\sharp\lib\is.js:110:59)
+    at Sharp.resize (C:\Users\Timothy Best\source\repos\Learn\Learn\node_modules\sharp\lib\resize.js:291:18)
+    at findCursorPosition (C:\Users\Timothy Best\source\repos\Learn\Learn\core\cursor.js:155:14)
+    at async Agent.applyAction (C:\Users\Timothy Best\source\repos\Learn\Learn\core\agent.js:212:36)
+    at async Agent.run (C:\Users\Timothy Best\source\repos\Learn\Learn\core\agent.js:45:17)
+    at async main (C:\Users\Timothy Best\source\repos\Learn\Learn\server.js:105:9)
+[2025-11-27T10:29:44.359Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:29:45.165Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:29:45.366Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:29:50.525Z] [WARN] Received SIGINT, shutting down...
+[2025-11-27T10:29:50.526Z] [ERROR] KILL SWITCH ACTIVATED: SIGINT
+[2025-11-27T10:29:51.577Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 1050,
+  "y": 720,
+  "reason": "Move mouse to the Connect button on the Remote Desktop Connection window to prepare for connection attempt."
+}
+[2025-11-27T10:29:51.577Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the Connect button on the Remote Desktop Connection window to prepare for connection attempt.","x":1050,"y":720}
+[2025-11-27T10:29:51.578Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the Connect button on the Remote Desktop Connection window to prepare for connection attempt.","x":1050,"y":720}
+[2025-11-27T10:29:51.578Z] [WARN] applyAction called but system is killed.
+[2025-11-27T10:29:52.380Z] [INFO] Agent main loop exited. Killed=true, Panic=false
+[2025-11-27T10:29:52.381Z] [INFO] Agent stopped.

@@ -1,0 +1,166 @@
+[2025-11-27T01:57:54.299Z] [INFO] Booting Windows AI Operator...
+[2025-11-27T01:57:54.304Z] [INFO] SafetyManager: Kill switch and watchdog initialized.
+[2025-11-27T01:57:54.305Z] [INFO] Goal UI listening at http://localhost:3001
+[2025-11-27T01:57:54.300Z] [INFO] Workspace: x=0, y=0, width=1920, height=1200
+[2025-11-27T01:57:54.306Z] [INFO] Agent started in mode="control", simulation="false"
+[2025-11-27T01:57:54.816Z] [INFO] Workspace: 1920x1200 (highlighted once)
+[2025-11-27T01:57:54.306Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:57:54.886Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:57:57.082Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 50,
+  "y": 40,
+  "reason": "Move mouse to the File menu to explore available options"
+}
+[2025-11-27T01:57:57.082Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the File menu to explore available options","x":50,"y":40}
+[2025-11-27T01:57:57.082Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the File menu to explore available options","x":50,"y":40}
+[2025-11-27T01:57:57.083Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the File menu to explore available options","x":50,"y":40}
+[2025-11-27T01:57:57.083Z] [INFO] [EXECUTE] mouse_move to (50,40)
+[2025-11-27T01:58:00.297Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:00.365Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:02.896Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_click",
+  "x": 45,
+  "y": 40,
+  "reason": "Click on the File menu to open and explore available options"
+}
+[2025-11-27T01:58:02.896Z] [DEBUG] LLM decided action: {"action":"mouse_click","reason":"Click on the File menu to open and explore available options","x":45,"y":40}
+[2025-11-27T01:58:02.896Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click on the File menu to open and explore available options","x":45,"y":40}
+[2025-11-27T01:58:02.896Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click on the File menu to open and explore available options","x":45,"y":40}
+[2025-11-27T01:58:02.897Z] [INFO] [EXECUTE] mouse_click at (45,40)
+[2025-11-27T01:58:03.845Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:03.915Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:05.749Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 40,
+  "y": 80,
+  "reason": "Move mouse to the Edit menu to explore available options"
+}
+[2025-11-27T01:58:05.749Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the Edit menu to explore available options","x":40,"y":80}
+[2025-11-27T01:58:05.749Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the Edit menu to explore available options","x":40,"y":80}
+[2025-11-27T01:58:05.750Z] [INFO] [EXECUTE] mouse_move to (40,80)
+[2025-11-27T01:58:05.750Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the Edit menu to explore available options","x":40,"y":80}
+[2025-11-27T01:58:06.628Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:06.675Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:08.564Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_click",
+  "x": 56,
+  "y": 44,
+  "reason": "Click on the Edit menu to open and explore available options"
+}
+[2025-11-27T01:58:08.564Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click on the Edit menu to open and explore available options","x":56,"y":44}
+[2025-11-27T01:58:08.564Z] [DEBUG] LLM decided action: {"action":"mouse_click","reason":"Click on the Edit menu to open and explore available options","x":56,"y":44}
+[2025-11-27T01:58:08.565Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click on the Edit menu to open and explore available options","x":56,"y":44}
+[2025-11-27T01:58:08.565Z] [INFO] [EXECUTE] mouse_click at (56,44)
+[2025-11-27T01:58:09.554Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:09.619Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:11.606Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 100,
+  "y": 80,
+  "reason": "Move mouse to the View menu to explore available options"
+}
+[2025-11-27T01:58:11.606Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the View menu to explore available options","x":100,"y":80}
+[2025-11-27T01:58:11.606Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the View menu to explore available options","x":100,"y":80}
+[2025-11-27T01:58:11.607Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the View menu to explore available options","x":100,"y":80}
+[2025-11-27T01:58:11.607Z] [INFO] [EXECUTE] mouse_move to (100,80)
+[2025-11-27T01:58:12.518Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:12.581Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:14.856Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":110,"y":60,"reason":"Click on the View menu to open and explore available options"}
+[2025-11-27T01:58:14.856Z] [DEBUG] LLM decided action: {"action":"mouse_click","reason":"Click on the View menu to open and explore available options","x":110,"y":60}
+[2025-11-27T01:58:14.856Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click on the View menu to open and explore available options","x":110,"y":60}
+[2025-11-27T01:58:14.856Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click on the View menu to open and explore available options","x":110,"y":60}
+[2025-11-27T01:58:14.856Z] [INFO] [EXECUTE] mouse_click at (110,60)
+[2025-11-27T01:58:15.826Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:15.880Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:17.883Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the 'View' menu area to explore the dropdown options","x":60,"y":45}
+[2025-11-27T01:58:17.883Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 60,
+  "y": 45,
+  "reason": "Move mouse to the 'View' menu area to explore the dropdown options"
+}
+[2025-11-27T01:58:17.883Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the 'View' menu area to explore the dropdown options","x":60,"y":45}
+[2025-11-27T01:58:17.884Z] [INFO] [EXECUTE] mouse_move to (60,45)
+[2025-11-27T01:58:17.883Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the 'View' menu area to explore the dropdown options","x":60,"y":45}
+[2025-11-27T01:58:18.774Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:18.827Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:20.618Z] [DEBUG] Raw LLM content: {"action":"mouse_move","x":110,"y":45,"reason":"Move mouse to the visible dropdown area under 'View' menu to explore the options"}
+[2025-11-27T01:58:20.618Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the visible dropdown area under 'View' menu to explore the options","x":110,"y":45}
+[2025-11-27T01:58:20.618Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the visible dropdown area under 'View' menu to explore the options","x":110,"y":45}
+[2025-11-27T01:58:20.618Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the visible dropdown area under 'View' menu to explore the options","x":110,"y":45}
+[2025-11-27T01:58:20.618Z] [INFO] [EXECUTE] mouse_move to (110,45)
+[2025-11-27T01:58:21.512Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:21.594Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:23.010Z] [DEBUG] Raw LLM content: {"action":"mouse_move","x":80,"y":70,"reason":"Move mouse to the first visible option in the View dropdown to explore it"}
+[2025-11-27T01:58:23.010Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the first visible option in the View dropdown to explore it","x":80,"y":70}
+[2025-11-27T01:58:23.010Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the first visible option in the View dropdown to explore it","x":80,"y":70}
+[2025-11-27T01:58:23.011Z] [INFO] [EXECUTE] mouse_move to (80,70)
+[2025-11-27T01:58:23.011Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the first visible option in the View dropdown to explore it","x":80,"y":70}
+[2025-11-27T01:58:23.886Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:23.951Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:25.349Z] [DEBUG] Raw LLM content: {"action":"mouse_move","x":70,"y":80,"reason":"Move mouse to the first visible option in the View dropdown to explore it further"}
+[2025-11-27T01:58:25.350Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the first visible option in the View dropdown to explore it further","x":70,"y":80}
+[2025-11-27T01:58:25.350Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the first visible option in the View dropdown to explore it further","x":70,"y":80}
+[2025-11-27T01:58:25.350Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the first visible option in the View dropdown to explore it further","x":70,"y":80}
+[2025-11-27T01:58:25.350Z] [INFO] [EXECUTE] mouse_move to (70,80)
+[2025-11-27T01:58:26.179Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:26.247Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:28.005Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the first visible option in the View dropdown to explore its functionality","x":60,"y":90}
+[2025-11-27T01:58:28.005Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":60,"y":90,"reason":"Click the first visible option in the View dropdown to explore its functionality"}
+[2025-11-27T01:58:28.005Z] [INFO] [EXECUTE] mouse_click at (60,90)
+[2025-11-27T01:58:28.005Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the first visible option in the View dropdown to explore its functionality","x":60,"y":90}
+[2025-11-27T01:58:28.005Z] [DEBUG] LLM decided action: {"action":"mouse_click","reason":"Click the first visible option in the View dropdown to explore its functionality","x":60,"y":90}
+[2025-11-27T01:58:28.962Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:29.029Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:31.040Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 60,
+  "y": 45,
+  "reason": "Move mouse to the second visible option in the View dropdown to explore it"
+}
+[2025-11-27T01:58:31.041Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the second visible option in the View dropdown to explore it","x":60,"y":45}
+[2025-11-27T01:58:31.040Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the second visible option in the View dropdown to explore it","x":60,"y":45}
+[2025-11-27T01:58:31.041Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the second visible option in the View dropdown to explore it","x":60,"y":45}
+[2025-11-27T01:58:31.041Z] [INFO] [EXECUTE] mouse_move to (60,45)
+[2025-11-27T01:58:31.945Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:32.032Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:33.538Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_click",
+  "x": 80,
+  "y": 120,
+  "reason": "Click the second visible option in the View dropdown to explore its functionality"
+}
+[2025-11-27T01:58:33.538Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the second visible option in the View dropdown to explore its functionality","x":80,"y":120}
+[2025-11-27T01:58:33.538Z] [DEBUG] LLM decided action: {"action":"mouse_click","reason":"Click the second visible option in the View dropdown to explore its functionality","x":80,"y":120}
+[2025-11-27T01:58:33.539Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the second visible option in the View dropdown to explore its functionality","x":80,"y":120}
+[2025-11-27T01:58:33.539Z] [INFO] [EXECUTE] mouse_click at (80,120)
+[2025-11-27T01:58:34.596Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:34.660Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:36.039Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_move",
+  "x": 60,
+  "y": 45,
+  "reason": "Move mouse to the File menu to explore available options"
+}
+[2025-11-27T01:58:36.039Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the File menu to explore available options","x":60,"y":45}
+[2025-11-27T01:58:36.039Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the File menu to explore available options","x":60,"y":45}
+[2025-11-27T01:58:36.039Z] [INFO] Applying action: {"action":"mouse_move","reason":"Move mouse to the File menu to explore available options","x":60,"y":45}
+[2025-11-27T01:58:36.039Z] [INFO] [EXECUTE] mouse_move to (60,45)
+[2025-11-27T01:58:36.978Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:37.046Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:38.582Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":44,"y":46,"reason":"Click on the File menu to open and explore available options"}
+[2025-11-27T01:58:38.582Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click on the File menu to open and explore available options","x":44,"y":46}
+[2025-11-27T01:58:38.582Z] [DEBUG] LLM decided action: {"action":"mouse_click","reason":"Click on the File menu to open and explore available options","x":44,"y":46}
+[2025-11-27T01:58:38.583Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click on the File menu to open and explore available options","x":44,"y":46}
+[2025-11-27T01:58:38.584Z] [INFO] [EXECUTE] mouse_click at (44,46)
+[2025-11-27T01:58:39.540Z] [DEBUG] Agent loop tick start
+[2025-11-27T01:58:39.598Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T01:58:41.309Z] [ERROR] KILL SWITCH ACTIVATED: SIGINT
+[2025-11-27T01:58:41.309Z] [WARN] Received SIGINT, shutting down...
+[2025-11-27T01:58:41.797Z] [DEBUG] LLM decided action: {"action":"mouse_move","reason":"Move mouse to the first visible option in the File menu dropdown to explore available options","x":40,"y":80}
+[2025-11-27T01:58:41.797Z] [DEBUG] Validated action from LLM: {"action":"mouse_move","reason":"Move mouse to the first visible option in the File menu dropdown to explore available options","x":40,"y":80}
+[2025-11-27T01:58:41.797Z] [DEBUG] Raw LLM content: {"action":"mouse_move","x":40,"y":80,"reason":"Move mouse to the first visible option in the File menu dropdown to explore available options"}
+[2025-11-27T01:58:41.798Z] [WARN] applyAction called but system is killed.
+[2025-11-27T01:58:42.602Z] [INFO] Agent main loop exited. Killed=true, Panic=false
+[2025-11-27T01:58:42.604Z] [INFO] Agent stopped.

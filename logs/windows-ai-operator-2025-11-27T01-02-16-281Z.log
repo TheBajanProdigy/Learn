@@ -1,0 +1,53 @@
+[2025-11-27T01:02:17.422Z] [INFO] Booting Windows AI Operator...
+[2025-11-27T01:02:17.423Z] [INFO] SafetyManager: Kill switch and watchdog initialized.
+[2025-11-27T01:02:17.425Z] [INFO] Agent started in mode="control", simulation="false"
+[2025-11-27T01:02:17.615Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T01:02:22.316Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1140,"y":675,"reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection."}
+[2025-11-27T01:02:22.318Z] [INFO] [EXECUTE] mouse_click at (1140,675)
+[2025-11-27T01:02:22.317Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1140,"y":675}
+[2025-11-27T01:02:22.316Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1140,"y":675}
+[2025-11-27T01:02:25.986Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T01:02:29.898Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1147,"y":675,"reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection."}
+[2025-11-27T01:02:29.898Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1147,"y":675}
+[2025-11-27T01:02:29.899Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1147,"y":675}
+[2025-11-27T01:02:29.900Z] [INFO] [EXECUTE] mouse_click at (1147,675)
+[2025-11-27T01:02:31.047Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T01:02:35.057Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1240,"y":720}
+[2025-11-27T01:02:35.057Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1240,"y":720,"reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection."}
+[2025-11-27T01:02:35.058Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1240,"y":720}
+[2025-11-27T01:02:35.058Z] [INFO] [EXECUTE] mouse_click at (1240,720)
+[2025-11-27T01:02:36.388Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T01:02:39.727Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1210,"y":675}
+[2025-11-27T01:02:39.727Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1210,"y":675,"reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection."}
+[2025-11-27T01:02:39.728Z] [INFO] [EXECUTE] mouse_click at (1210,675)
+[2025-11-27T01:02:39.727Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1210,"y":675}
+[2025-11-27T01:02:40.983Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T01:02:44.820Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1146,"y":664,"reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection."}
+[2025-11-27T01:02:44.820Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1146,"y":664}
+[2025-11-27T01:02:44.821Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1146,"y":664}
+[2025-11-27T01:02:44.821Z] [INFO] [EXECUTE] mouse_click at (1146,664)
+[2025-11-27T01:02:46.114Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T01:02:49.345Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1140,"y":670,"reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection."}
+[2025-11-27T01:02:49.346Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1140,"y":670}
+[2025-11-27T01:02:49.345Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1140,"y":670}
+[2025-11-27T01:02:49.346Z] [INFO] [EXECUTE] mouse_click at (1140,670)
+[2025-11-27T01:02:50.584Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T01:02:54.250Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1144,"y":678,"reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection."}
+[2025-11-27T01:02:54.251Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1144,"y":678}
+[2025-11-27T01:02:54.251Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1144,"y":678}
+[2025-11-27T01:02:54.252Z] [INFO] [EXECUTE] mouse_click at (1144,678)
+[2025-11-27T01:02:55.612Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T01:02:59.195Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1140,"y":720,"reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection."}
+[2025-11-27T01:02:59.195Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1140,"y":720}
+[2025-11-27T01:02:59.196Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1140,"y":720}
+[2025-11-27T01:02:59.196Z] [INFO] [EXECUTE] mouse_click at (1140,720)
+[2025-11-27T01:03:03.893Z] [DEBUG] Captured workspace screenshot via nut-js. region={x:0, y:0, w:1536, h:960}
+[2025-11-27T01:03:05.155Z] [WARN] Received SIGINT, shutting down...
+[2025-11-27T01:03:05.156Z] [ERROR] KILL SWITCH ACTIVATED: SIGINT
+[2025-11-27T01:03:08.487Z] [WARN] Received SIGINT, shutting down...
+[2025-11-27T01:03:08.928Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1200,"y":720,"reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection."}
+[2025-11-27T01:03:08.928Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the Connect button in the Remote Desktop Connection window to initiate the connection.","x":1200,"y":720}
+[2025-11-27T01:03:08.929Z] [WARN] applyAction called but system is killed.
+[2025-11-27T01:03:09.744Z] [INFO] Agent main loop exited. Killed=true, Panic=false
+[2025-11-27T01:03:09.745Z] [INFO] Agent stopped.
+[2025-11-27T01:03:10.966Z] [WARN] Received SIGINT, shutting down...

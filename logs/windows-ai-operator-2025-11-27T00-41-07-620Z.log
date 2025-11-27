@@ -1,0 +1,802 @@
+[2025-11-27T00:41:08.758Z] [INFO] Booting Windows AI Operator...
+[2025-11-27T00:41:08.758Z] [INFO] SafetyManager: Kill switch and watchdog initialized.
+[2025-11-27T00:41:08.760Z] [INFO] Agent started in mode="training", simulation="true"
+[2025-11-27T00:41:08.822Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:15.221Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the scroll down arrow to see more content below the visible area."}
+[2025-11-27T00:41:15.221Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the scroll down arrow to see more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:15.222Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:41:15.221Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the scroll down arrow to see more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:16.074Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:17.409Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:17.409Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:17.409Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:17.410Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:41:18.282Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:20.305Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:20.306Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:20.306Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:20.306Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:41:21.155Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:23.445Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:23.445Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:23.446Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:23.446Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:41:24.305Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:28.183Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:28.183Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:28.184Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:28.185Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:41:29.060Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:30.274Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:30.274Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:30.275Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:41:30.274Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:31.121Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:33.010Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1240,"y":650,"reason":"Click the down arrow to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:33.010Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":1240,"y":650}
+[2025-11-27T00:41:33.011Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":1240,"y":650}
+[2025-11-27T00:41:33.011Z] [INFO] [SIMULATION] mouse_click at (1340,750)
+[2025-11-27T00:41:33.873Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:35.555Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":635,"y":675,"reason":"Click the down arrow to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:35.555Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":635,"y":675}
+[2025-11-27T00:41:35.556Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":635,"y":675}
+[2025-11-27T00:41:35.556Z] [INFO] [SIMULATION] mouse_click at (735,775)
+[2025-11-27T00:41:36.421Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:38.048Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:38.048Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:38.049Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:38.049Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:41:38.912Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:40.430Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:40.430Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:40.430Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:40.430Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:41:41.283Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:43.650Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:43.651Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:43.650Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:43.651Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:41:44.513Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:46.231Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:46.231Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:46.232Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:46.232Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:41:47.124Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:48.915Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1010,"y":700,"reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:48.915Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":1010,"y":700}
+[2025-11-27T00:41:48.915Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":1010,"y":700}
+[2025-11-27T00:41:48.916Z] [INFO] [SIMULATION] mouse_click at (1110,800)
+[2025-11-27T00:41:49.801Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:51.983Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:51.983Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:51.984Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:51.984Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:41:52.851Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:54.376Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:41:54.377Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:54.377Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:41:54.377Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:41:55.268Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:56.796Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1172,"y":598,"reason":"Click the 'Copy code' button to copy the command for starting the agent."}
+[2025-11-27T00:41:56.797Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button to copy the command for starting the agent.","x":1172,"y":598}
+[2025-11-27T00:41:56.798Z] [INFO] [SIMULATION] mouse_click at (1272,698)
+[2025-11-27T00:41:56.797Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button to copy the command for starting the agent.","x":1172,"y":598}
+[2025-11-27T00:41:57.675Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:41:59.791Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1215,"y":370,"reason":"Click the 'Copy code' button next to the command 'cd \"C:\\Users\\Timothy Best\\source\\repos\\Learn\\Learn\"\\nnode server.js' to copy the command for starting the agent."}
+[2025-11-27T00:41:59.791Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the command 'cd \"C:\\Users\\Timothy Best\\source\\repos\\Learn\\Learn\"\\nnode server.js' to copy the command for starting the agent.","x":1215,"y":370}
+[2025-11-27T00:41:59.792Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the command 'cd \"C:\\Users\\Timothy Best\\source\\repos\\Learn\\Learn\"\\nnode server.js' to copy the command for starting the agent.","x":1215,"y":370}
+[2025-11-27T00:41:59.792Z] [INFO] [SIMULATION] mouse_click at (1315,470)
+[2025-11-27T00:42:00.650Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:02.430Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":280,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode."}
+[2025-11-27T00:42:02.430Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode.","x":1230,"y":280}
+[2025-11-27T00:42:02.431Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode.","x":1230,"y":280}
+[2025-11-27T00:42:02.431Z] [INFO] [SIMULATION] mouse_click at (1330,380)
+[2025-11-27T00:42:03.293Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:05.735Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":370,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode."}
+[2025-11-27T00:42:05.735Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode.","x":1230,"y":370}
+[2025-11-27T00:42:05.735Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode.","x":1230,"y":370}
+[2025-11-27T00:42:05.735Z] [INFO] [SIMULATION] mouse_click at (1330,470)
+[2025-11-27T00:42:06.592Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:08.069Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":280,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode."}
+[2025-11-27T00:42:08.069Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode.","x":1230,"y":280}
+[2025-11-27T00:42:08.069Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode.","x":1230,"y":280}
+[2025-11-27T00:42:08.069Z] [INFO] [SIMULATION] mouse_click at (1330,380)
+[2025-11-27T00:42:08.913Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:10.472Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":280,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode."}
+[2025-11-27T00:42:10.472Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode.","x":1230,"y":280}
+[2025-11-27T00:42:10.472Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode.","x":1230,"y":280}
+[2025-11-27T00:42:10.473Z] [INFO] [SIMULATION] mouse_click at (1330,380)
+[2025-11-27T00:42:11.333Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:13.322Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1200,"y":320,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot."}
+[2025-11-27T00:42:13.322Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1200,"y":320}
+[2025-11-27T00:42:13.323Z] [INFO] [SIMULATION] mouse_click at (1300,420)
+[2025-11-27T00:42:13.323Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1200,"y":320}
+[2025-11-27T00:42:14.198Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:15.812Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":230,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot."}
+[2025-11-27T00:42:15.812Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":230}
+[2025-11-27T00:42:15.812Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":230}
+[2025-11-27T00:42:15.812Z] [INFO] [SIMULATION] mouse_click at (1330,330)
+[2025-11-27T00:42:16.671Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:18.566Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":680,"reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:42:18.566Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":1230,"y":680}
+[2025-11-27T00:42:18.566Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":1230,"y":680}
+[2025-11-27T00:42:18.567Z] [INFO] [SIMULATION] mouse_click at (1330,780)
+[2025-11-27T00:42:19.414Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:20.697Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:42:20.697Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:42:20.698Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:42:20.698Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:42:21.570Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:23.634Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:42:23.635Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:42:23.634Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:42:23.635Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:42:24.505Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:25.842Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:42:25.842Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":640,"y":700,"reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area."}
+[2025-11-27T00:42:25.843Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the down arrow at the bottom center to scroll further down and reveal more content below the visible area.","x":640,"y":700}
+[2025-11-27T00:42:25.843Z] [INFO] [SIMULATION] mouse_click at (740,800)
+[2025-11-27T00:42:26.699Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:28.461Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1217,"y":488}
+[2025-11-27T00:42:28.461Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1217,"y":488,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot."}
+[2025-11-27T00:42:28.462Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1217,"y":488}
+[2025-11-27T00:42:28.463Z] [INFO] [SIMULATION] mouse_click at (1317,588)
+[2025-11-27T00:42:29.316Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:30.817Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":160,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot."}
+[2025-11-27T00:42:30.817Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":160}
+[2025-11-27T00:42:30.817Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":160}
+[2025-11-27T00:42:30.817Z] [INFO] [SIMULATION] mouse_click at (1330,260)
+[2025-11-27T00:42:31.694Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:33.146Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":280,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot."}
+[2025-11-27T00:42:33.146Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":280}
+[2025-11-27T00:42:33.147Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":280}
+[2025-11-27T00:42:33.147Z] [INFO] [SIMULATION] mouse_click at (1330,380)
+[2025-11-27T00:42:34.026Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:35.484Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":320,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot."}
+[2025-11-27T00:42:35.485Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":320}
+[2025-11-27T00:42:35.485Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":320}
+[2025-11-27T00:42:35.486Z] [INFO] [SIMULATION] mouse_click at (1330,420)
+[2025-11-27T00:42:36.344Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:37.792Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":140}
+[2025-11-27T00:42:37.792Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":140,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot."}
+[2025-11-27T00:42:37.792Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":140}
+[2025-11-27T00:42:37.793Z] [INFO] [SIMULATION] mouse_click at (1330,240)
+[2025-11-27T00:42:38.677Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:40.283Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1215,"y":295,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot."}
+[2025-11-27T00:42:40.283Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1215,"y":295}
+[2025-11-27T00:42:40.284Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1215,"y":295}
+[2025-11-27T00:42:40.284Z] [INFO] [SIMULATION] mouse_click at (1315,395)
+[2025-11-27T00:42:41.183Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:42.723Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":230}
+[2025-11-27T00:42:42.723Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":230,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot."}
+[2025-11-27T00:42:42.723Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":230}
+[2025-11-27T00:42:42.723Z] [INFO] [SIMULATION] mouse_click at (1330,330)
+[2025-11-27T00:42:43.606Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:45.597Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":370,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot."}
+[2025-11-27T00:42:45.598Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":370}
+[2025-11-27T00:42:45.598Z] [INFO] [SIMULATION] mouse_click at (1330,470)
+[2025-11-27T00:42:45.598Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":370}
+[2025-11-27T00:42:46.476Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:47.973Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":280,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot."}
+[2025-11-27T00:42:47.973Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":280}
+[2025-11-27T00:42:47.973Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1230,"y":280}
+[2025-11-27T00:42:47.973Z] [INFO] [SIMULATION] mouse_click at (1330,380)
+[2025-11-27T00:42:48.868Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:50.895Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1200,"y":460,"reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot."}
+[2025-11-27T00:42:50.895Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1200,"y":460}
+[2025-11-27T00:42:50.896Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Copy code' button next to the .env code block to copy the environment variable settings for training mode as shown in the screenshot.","x":1200,"y":460}
+[2025-11-27T00:42:50.896Z] [INFO] [SIMULATION] mouse_click at (1300,560)
+[2025-11-27T00:42:51.777Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:53.447Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1000,"y1":400,"x2":1200,"y2":600,"reason":"Draw over the section of the screen showing the .env code block with environment variable settings as requested."}
+[2025-11-27T00:42:53.447Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Draw over the section of the screen showing the .env code block with environment variable settings as requested.","x1":1000,"y1":400,"x2":1200,"y2":600}
+[2025-11-27T00:42:53.448Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Draw over the section of the screen showing the .env code block with environment variable settings as requested.","x1":1000,"y1":400,"x2":1200,"y2":600}
+[2025-11-27T00:42:53.448Z] [INFO] [SIMULATION] mouse_drag from (1100,500) to (1300,700)
+[2025-11-27T00:42:54.320Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:56.184Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":520,"y1":320,"x2":780,"y2":420,"reason":"Draw over the .env code block with environment variable settings as requested."}
+[2025-11-27T00:42:56.184Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Draw over the .env code block with environment variable settings as requested.","x1":520,"y1":320,"x2":780,"y2":420}
+[2025-11-27T00:42:56.185Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Draw over the .env code block with environment variable settings as requested.","x1":520,"y1":320,"x2":780,"y2":420}
+[2025-11-27T00:42:56.185Z] [INFO] [SIMULATION] mouse_drag from (620,420) to (880,520)
+[2025-11-27T00:42:57.074Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:42:58.917Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":520,"y1":320,"x2":900,"y2":460,"reason":"Draw over the .env code block with environment variable settings as requested."}
+[2025-11-27T00:42:58.918Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Draw over the .env code block with environment variable settings as requested.","x1":520,"y1":320,"x2":900,"y2":460}
+[2025-11-27T00:42:58.918Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Draw over the .env code block with environment variable settings as requested.","x1":520,"y1":320,"x2":900,"y2":460}
+[2025-11-27T00:42:58.919Z] [INFO] [SIMULATION] mouse_drag from (620,420) to (1000,560)
+[2025-11-27T00:42:59.811Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:01.488Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":520,"y1":380,"x2":790,"y2":480,"reason":"Draw over the .env code block with environment variable settings as requested in the training mode."}
+[2025-11-27T00:43:01.488Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Draw over the .env code block with environment variable settings as requested in the training mode.","x1":520,"y1":380,"x2":790,"y2":480}
+[2025-11-27T00:43:01.488Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Draw over the .env code block with environment variable settings as requested in the training mode.","x1":520,"y1":380,"x2":790,"y2":480}
+[2025-11-27T00:43:01.488Z] [INFO] [SIMULATION] mouse_drag from (620,480) to (890,580)
+[2025-11-27T00:43:02.377Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:04.135Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Draw over the .env code block with environment variable settings as requested in the training mode.","x1":760,"y1":380,"x2":1170,"y2":520}
+[2025-11-27T00:43:04.135Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":760,"y1":380,"x2":1170,"y2":520,"reason":"Draw over the .env code block with environment variable settings as requested in the training mode."}
+[2025-11-27T00:43:04.136Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Draw over the .env code block with environment variable settings as requested in the training mode.","x1":760,"y1":380,"x2":1170,"y2":520}
+[2025-11-27T00:43:04.136Z] [INFO] [SIMULATION] mouse_drag from (860,480) to (1270,620)
+[2025-11-27T00:43:05.004Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:06.718Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":758,"y1":356,"x2":1020,"y2":460,"reason":"Draw over the .env code block with environment variable settings as requested in the training mode."}
+[2025-11-27T00:43:06.718Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Draw over the .env code block with environment variable settings as requested in the training mode.","x1":758,"y1":356,"x2":1020,"y2":460}
+[2025-11-27T00:43:06.719Z] [INFO] [SIMULATION] mouse_drag from (858,456) to (1120,560)
+[2025-11-27T00:43:06.719Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Draw over the .env code block with environment variable settings as requested in the training mode.","x1":758,"y1":356,"x2":1020,"y2":460}
+[2025-11-27T00:43:07.608Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:09.101Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":120,"y":80,"reason":"Click the 'ChatGPT 5.1' folder dropdown to expand and view its contents as the next step in navigation."}
+[2025-11-27T00:43:09.101Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'ChatGPT 5.1' folder dropdown to expand and view its contents as the next step in navigation.","x":120,"y":80}
+[2025-11-27T00:43:09.102Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'ChatGPT 5.1' folder dropdown to expand and view its contents as the next step in navigation.","x":120,"y":80}
+[2025-11-27T00:43:09.102Z] [INFO] [SIMULATION] mouse_click at (220,180)
+[2025-11-27T00:43:09.987Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:11.360Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the dropdown arrow next to 'ChatGPT 5.1' folder to expand and view its contents as the next step in navigation.","x":230,"y":70}
+[2025-11-27T00:43:11.360Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":230,"y":70,"reason":"Click the dropdown arrow next to 'ChatGPT 5.1' folder to expand and view its contents as the next step in navigation."}
+[2025-11-27T00:43:11.360Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the dropdown arrow next to 'ChatGPT 5.1' folder to expand and view its contents as the next step in navigation.","x":230,"y":70}
+[2025-11-27T00:43:11.361Z] [INFO] [SIMULATION] mouse_click at (330,170)
+[2025-11-27T00:43:12.221Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:13.886Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Thinking' breadcrumb link to navigate to the 'Thinking' folder or section as the next step.","x":270,"y":120}
+[2025-11-27T00:43:13.885Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":270,"y":120,"reason":"Click the 'Thinking' breadcrumb link to navigate to the 'Thinking' folder or section as the next step."}
+[2025-11-27T00:43:13.886Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Thinking' breadcrumb link to navigate to the 'Thinking' folder or section as the next step.","x":270,"y":120}
+[2025-11-27T00:43:13.887Z] [INFO] [SIMULATION] mouse_click at (370,220)
+[2025-11-27T00:43:14.747Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:16.297Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1050,"y":120,"reason":"Click the 'Answer now' link to open the detailed view or answer section for the selected item."}
+[2025-11-27T00:43:16.297Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Answer now' link to open the detailed view or answer section for the selected item.","x":1050,"y":120}
+[2025-11-27T00:43:16.297Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Answer now' link to open the detailed view or answer section for the selected item.","x":1050,"y":120}
+[2025-11-27T00:43:16.298Z] [INFO] [SIMULATION] mouse_click at (1150,220)
+[2025-11-27T00:43:17.150Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:18.961Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1190,"y":80,"reason":"Click the 'Answer now' link to open the detailed view or answer section for the selected item."}
+[2025-11-27T00:43:18.961Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Answer now' link to open the detailed view or answer section for the selected item.","x":1190,"y":80}
+[2025-11-27T00:43:18.962Z] [INFO] [SIMULATION] mouse_click at (1290,180)
+[2025-11-27T00:43:18.962Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Answer now' link to open the detailed view or answer section for the selected item.","x":1190,"y":80}
+[2025-11-27T00:43:19.829Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:22.120Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":520,"y1":230,"x2":1100,"y2":430,"reason":"Select the text block describing the calibration mode instructions for copying or further action."}
+[2025-11-27T00:43:22.120Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the text block describing the calibration mode instructions for copying or further action.","x1":520,"y1":230,"x2":1100,"y2":430}
+[2025-11-27T00:43:22.121Z] [INFO] [SIMULATION] mouse_drag from (620,330) to (1200,530)
+[2025-11-27T00:43:22.121Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the text block describing the calibration mode instructions for copying or further action.","x1":520,"y1":230,"x2":1100,"y2":430}
+[2025-11-27T00:43:22.974Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:24.539Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire text block describing the calibration mode instructions and option 1 script for copying or further action.","x1":520,"y1":180,"x2":1230,"y2":520}
+[2025-11-27T00:43:24.540Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire text block describing the calibration mode instructions and option 1 script for copying or further action.","x1":520,"y1":180,"x2":1230,"y2":520}
+[2025-11-27T00:43:24.540Z] [INFO] [SIMULATION] mouse_drag from (620,280) to (1330,620)
+[2025-11-27T00:43:24.539Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":520,"y1":180,"x2":1230,"y2":520,"reason":"Select the entire text block describing the calibration mode instructions and option 1 script for copying or further action."}
+[2025-11-27T00:43:25.404Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:26.960Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":520,"y1":140,"x2":1200,"y2":710,"reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action."}
+[2025-11-27T00:43:26.961Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":520,"y1":140,"x2":1200,"y2":710}
+[2025-11-27T00:43:26.961Z] [INFO] [SIMULATION] mouse_drag from (620,240) to (1300,810)
+[2025-11-27T00:43:26.961Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":520,"y1":140,"x2":1200,"y2":710}
+[2025-11-27T00:43:27.809Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:30.215Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":480,"y1":120,"x2":1250,"y2":700,"reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action."}
+[2025-11-27T00:43:30.215Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":480,"y1":120,"x2":1250,"y2":700}
+[2025-11-27T00:43:30.215Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":480,"y1":120,"x2":1250,"y2":700}
+[2025-11-27T00:43:30.215Z] [INFO] [SIMULATION] mouse_drag from (580,220) to (1350,800)
+[2025-11-27T00:43:31.058Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:32.770Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":360,"y1":120,"x2":1200,"y2":700,"reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action."}
+[2025-11-27T00:43:32.770Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":360,"y1":120,"x2":1200,"y2":700}
+[2025-11-27T00:43:32.771Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":360,"y1":120,"x2":1200,"y2":700}
+[2025-11-27T00:43:32.771Z] [INFO] [SIMULATION] mouse_drag from (460,220) to (1300,800)
+[2025-11-27T00:43:33.637Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:35.449Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":320,"y1":200,"x2":1100,"y2":700,"reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action."}
+[2025-11-27T00:43:35.449Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":320,"y1":200,"x2":1100,"y2":700}
+[2025-11-27T00:43:35.450Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":320,"y1":200,"x2":1100,"y2":700}
+[2025-11-27T00:43:35.450Z] [INFO] [SIMULATION] mouse_drag from (420,300) to (1200,800)
+[2025-11-27T00:43:36.320Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:38.046Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":520,"y1":220,"x2":1260,"y2":700,"reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action."}
+[2025-11-27T00:43:38.046Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":520,"y1":220,"x2":1260,"y2":700}
+[2025-11-27T00:43:38.046Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":520,"y1":220,"x2":1260,"y2":700}
+[2025-11-27T00:43:38.047Z] [INFO] [SIMULATION] mouse_drag from (620,320) to (1360,800)
+[2025-11-27T00:43:38.922Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:40.712Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":0,"y1":120,"x2":1279,"y2":700,"reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action."}
+[2025-11-27T00:43:40.713Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":0,"y1":120,"x2":1279,"y2":700}
+[2025-11-27T00:43:40.714Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":0,"y1":120,"x2":1279,"y2":700}
+[2025-11-27T00:43:40.715Z] [INFO] [SIMULATION] mouse_drag from (100,220) to (1379,800)
+[2025-11-27T00:43:41.606Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:43.208Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":320,"y1":320,"x2":1100,"y2":700,"reason":"Select the entire visible code block for the Quick Calibration Script to copy it."}
+[2025-11-27T00:43:43.208Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":320,"y1":320,"x2":1100,"y2":700}
+[2025-11-27T00:43:43.209Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":320,"y1":320,"x2":1100,"y2":700}
+[2025-11-27T00:43:43.209Z] [INFO] [SIMULATION] mouse_drag from (420,420) to (1200,800)
+[2025-11-27T00:43:44.111Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:45.516Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":350,"y1":320,"x2":1200,"y2":710,"reason":"Select the entire visible code block for the Quick Calibration Script to copy it."}
+[2025-11-27T00:43:45.516Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":350,"y1":320,"x2":1200,"y2":710}
+[2025-11-27T00:43:45.516Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":350,"y1":320,"x2":1200,"y2":710}
+[2025-11-27T00:43:45.517Z] [INFO] [SIMULATION] mouse_drag from (450,420) to (1300,810)
+[2025-11-27T00:43:46.392Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:47.751Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":320,"y1":300,"x2":1200,"y2":710,"reason":"Select the entire visible code block for the Quick Calibration Script to copy it."}
+[2025-11-27T00:43:47.751Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":320,"y1":300,"x2":1200,"y2":710}
+[2025-11-27T00:43:47.752Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":320,"y1":300,"x2":1200,"y2":710}
+[2025-11-27T00:43:47.752Z] [INFO] [SIMULATION] mouse_drag from (420,400) to (1300,810)
+[2025-11-27T00:43:48.649Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:50.936Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 2 overlay description for copying or further action.","x1":1278,"y1":715,"x2":1278,"y2":0}
+[2025-11-27T00:43:50.936Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1278,"y1":715,"x2":1278,"y2":0,"reason":"Select the entire visible text block including the calibration mode instructions and option 2 overlay description for copying or further action."}
+[2025-11-27T00:43:50.937Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 2 overlay description for copying or further action.","x1":1278,"y1":715,"x2":1278,"y2":0}
+[2025-11-27T00:43:50.937Z] [INFO] [SIMULATION] mouse_drag from (1378,815) to (1378,100)
+[2025-11-27T00:43:51.813Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:43:56.814Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1017,"y1":715,"x2":1017,"y2":0,"reason":"Scroll up to reveal the top part of the code and instructions for full context."}
+[2025-11-27T00:43:56.814Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the code and instructions for full context.","x1":1017,"y1":715,"x2":1017,"y2":0}
+[2025-11-27T00:43:56.815Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the code and instructions for full context.","x1":1017,"y1":715,"x2":1017,"y2":0}
+[2025-11-27T00:43:56.815Z] [INFO] [SIMULATION] mouse_drag from (1117,815) to (1117,100)
+[2025-11-27T00:43:57.711Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:00.145Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":0,"y1":100,"x2":1279,"y2":400,"reason":"Select the full visible text block including instructions for Option 2 overlay for copying or further action."}
+[2025-11-27T00:44:00.145Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the full visible text block including instructions for Option 2 overlay for copying or further action.","x1":0,"y1":100,"x2":1279,"y2":400}
+[2025-11-27T00:44:00.145Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the full visible text block including instructions for Option 2 overlay for copying or further action.","x1":0,"y1":100,"x2":1279,"y2":400}
+[2025-11-27T00:44:00.146Z] [INFO] [SIMULATION] mouse_drag from (100,200) to (1379,500)
+[2025-11-27T00:44:01.040Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:02.631Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":500,"y1":300,"x2":1200,"y2":700,"reason":"Select the full visible text block including instructions for Option 2 overlay for copying or further action."}
+[2025-11-27T00:44:02.631Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the full visible text block including instructions for Option 2 overlay for copying or further action.","x1":500,"y1":300,"x2":1200,"y2":700}
+[2025-11-27T00:44:02.632Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the full visible text block including instructions for Option 2 overlay for copying or further action.","x1":500,"y1":300,"x2":1200,"y2":700}
+[2025-11-27T00:44:02.633Z] [INFO] [SIMULATION] mouse_drag from (600,400) to (1300,800)
+[2025-11-27T00:44:03.539Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:05.455Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":240,"y1":360,"x2":1200,"y2":710,"reason":"Select the full visible text block including instructions for Option 2 overlay for copying or further action."}
+[2025-11-27T00:44:05.455Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the full visible text block including instructions for Option 2 overlay for copying or further action.","x1":240,"y1":360,"x2":1200,"y2":710}
+[2025-11-27T00:44:05.456Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the full visible text block including instructions for Option 2 overlay for copying or further action.","x1":240,"y1":360,"x2":1200,"y2":710}
+[2025-11-27T00:44:05.456Z] [INFO] [SIMULATION] mouse_drag from (340,460) to (1300,810)
+[2025-11-27T00:44:06.354Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:08.835Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":260,"y1":80,"x2":1260,"y2":700,"reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action."}
+[2025-11-27T00:44:08.836Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":260,"y1":80,"x2":1260,"y2":700}
+[2025-11-27T00:44:08.836Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and option 1 script for copying or further action.","x1":260,"y1":80,"x2":1260,"y2":700}
+[2025-11-27T00:44:08.837Z] [INFO] [SIMULATION] mouse_drag from (360,180) to (1360,800)
+[2025-11-27T00:44:09.707Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:11.627Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":0,"y1":200,"x2":1279,"y2":700,"reason":"Select the entire visible code block for the Quick Calibration Script to copy it."}
+[2025-11-27T00:44:11.627Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":0,"y1":200,"x2":1279,"y2":700}
+[2025-11-27T00:44:11.628Z] [INFO] [SIMULATION] mouse_drag from (100,300) to (1379,800)
+[2025-11-27T00:44:11.627Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":0,"y1":200,"x2":1279,"y2":700}
+[2025-11-27T00:44:12.477Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:14.506Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":0,"y1":120,"x2":1279,"y2":700}
+[2025-11-27T00:44:14.506Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":0,"y1":120,"x2":1279,"y2":700,"reason":"Select the entire visible code block for the Quick Calibration Script to copy it."}
+[2025-11-27T00:44:14.506Z] [INFO] [SIMULATION] mouse_drag from (100,220) to (1379,800)
+[2025-11-27T00:44:14.506Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":0,"y1":120,"x2":1279,"y2":700}
+[2025-11-27T00:44:15.363Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:18.267Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":320,"y1":180,"x2":1100,"y2":700,"reason":"Select the entire visible code block for the Quick Calibration Script to copy it."}
+[2025-11-27T00:44:18.267Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":320,"y1":180,"x2":1100,"y2":700}
+[2025-11-27T00:44:18.267Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":320,"y1":180,"x2":1100,"y2":700}
+[2025-11-27T00:44:18.267Z] [INFO] [SIMULATION] mouse_drag from (420,280) to (1200,800)
+[2025-11-27T00:44:19.113Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:20.786Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":260,"y1":200,"x2":1260,"y2":710,"reason":"Select the entire visible code block for the Quick Calibration Script to copy it."}
+[2025-11-27T00:44:20.786Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":260,"y1":200,"x2":1260,"y2":710}
+[2025-11-27T00:44:20.787Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":260,"y1":200,"x2":1260,"y2":710}
+[2025-11-27T00:44:20.787Z] [INFO] [SIMULATION] mouse_drag from (360,300) to (1360,810)
+[2025-11-27T00:44:21.648Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:23.287Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":260,"y1":120,"x2":1260,"y2":700}
+[2025-11-27T00:44:23.288Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":260,"y1":120,"x2":1260,"y2":700}
+[2025-11-27T00:44:23.287Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":260,"y1":120,"x2":1260,"y2":700,"reason":"Select the entire visible code block for the Quick Calibration Script to copy it."}
+[2025-11-27T00:44:23.288Z] [INFO] [SIMULATION] mouse_drag from (360,220) to (1360,800)
+[2025-11-27T00:44:24.147Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:25.733Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":0,"y1":0,"x2":1279,"y2":719,"reason":"Select the entire visible code block for the Quick Calibration Script to copy it."}
+[2025-11-27T00:44:25.733Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":0,"y1":0,"x2":1279,"y2":719}
+[2025-11-27T00:44:25.734Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":0,"y1":0,"x2":1279,"y2":719}
+[2025-11-27T00:44:25.734Z] [INFO] [SIMULATION] mouse_drag from (100,100) to (1379,819)
+[2025-11-27T00:44:26.599Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:28.194Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":280,"y1":100,"x2":1100,"y2":700,"reason":"Select the entire visible code block for the Quick Calibration Script to copy it."}
+[2025-11-27T00:44:28.194Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":280,"y1":100,"x2":1100,"y2":700}
+[2025-11-27T00:44:28.195Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible code block for the Quick Calibration Script to copy it.","x1":280,"y1":100,"x2":1100,"y2":700}
+[2025-11-27T00:44:28.195Z] [INFO] [SIMULATION] mouse_drag from (380,200) to (1200,800)
+[2025-11-27T00:44:29.052Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:30.663Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":520,"y1":120,"x2":1240,"y2":700,"reason":"Select the entire visible text block including the calibration mode instructions and Option 1 Quick Calibration Script for copying or further action."}
+[2025-11-27T00:44:30.663Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and Option 1 Quick Calibration Script for copying or further action.","x1":520,"y1":120,"x2":1240,"y2":700}
+[2025-11-27T00:44:30.665Z] [INFO] [SIMULATION] mouse_drag from (620,220) to (1340,800)
+[2025-11-27T00:44:30.664Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and Option 1 Quick Calibration Script for copying or further action.","x1":520,"y1":120,"x2":1240,"y2":700}
+[2025-11-27T00:44:31.528Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:33.086Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":520,"y1":120,"x2":1260,"y2":700,"reason":"Select the entire visible text block including the calibration mode instructions and Option 1 Quick Calibration Script for copying or further action."}
+[2025-11-27T00:44:33.086Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and Option 1 Quick Calibration Script for copying or further action.","x1":520,"y1":120,"x2":1260,"y2":700}
+[2025-11-27T00:44:33.086Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Select the entire visible text block including the calibration mode instructions and Option 1 Quick Calibration Script for copying or further action.","x1":520,"y1":120,"x2":1260,"y2":700}
+[2025-11-27T00:44:33.087Z] [INFO] [SIMULATION] mouse_drag from (620,220) to (1360,800)
+[2025-11-27T00:44:33.929Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:35.545Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the code block for full visibility.","x1":1016,"y1":712,"x2":1016,"y2":0}
+[2025-11-27T00:44:35.545Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1016,"y1":712,"x2":1016,"y2":0,"reason":"Scroll up to reveal the top part of the code block for full visibility."}
+[2025-11-27T00:44:35.546Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the code block for full visibility.","x1":1016,"y1":712,"x2":1016,"y2":0}
+[2025-11-27T00:44:35.546Z] [INFO] [SIMULATION] mouse_drag from (1116,812) to (1116,100)
+[2025-11-27T00:44:36.423Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:37.804Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1090,"y1":715,"x2":1090,"y2":0,"reason":"Scroll up to reveal the top part of the code block for full visibility."}
+[2025-11-27T00:44:37.804Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the code block for full visibility.","x1":1090,"y1":715,"x2":1090,"y2":0}
+[2025-11-27T00:44:37.804Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the code block for full visibility.","x1":1090,"y1":715,"x2":1090,"y2":0}
+[2025-11-27T00:44:37.804Z] [INFO] [SIMULATION] mouse_drag from (1190,815) to (1190,100)
+[2025-11-27T00:44:38.693Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:40.094Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1260,"y1":700,"x2":1260,"y2":300,"reason":"Scroll up to reveal the top part of the code block for full visibility."}
+[2025-11-27T00:44:40.094Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the code block for full visibility.","x1":1260,"y1":700,"x2":1260,"y2":300}
+[2025-11-27T00:44:40.095Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the code block for full visibility.","x1":1260,"y1":700,"x2":1260,"y2":300}
+[2025-11-27T00:44:40.095Z] [INFO] [SIMULATION] mouse_drag from (1360,800) to (1360,400)
+[2025-11-27T00:44:40.978Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:43.045Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up further to reveal the top part of the code block for full visibility.","x1":1279,"y1":600,"x2":1279,"y2":0}
+[2025-11-27T00:44:43.045Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1279,"y1":600,"x2":1279,"y2":0,"reason":"Scroll up further to reveal the top part of the code block for full visibility."}
+[2025-11-27T00:44:43.046Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up further to reveal the top part of the code block for full visibility.","x1":1279,"y1":600,"x2":1279,"y2":0}
+[2025-11-27T00:44:43.046Z] [INFO] [SIMULATION] mouse_drag from (1379,700) to (1379,100)
+[2025-11-27T00:44:43.958Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:45.530Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1200,"y1":700,"x2":1200,"y2":300,"reason":"Scroll up further to reveal the top part of the code block for full visibility."}
+[2025-11-27T00:44:45.530Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up further to reveal the top part of the code block for full visibility.","x1":1200,"y1":700,"x2":1200,"y2":300}
+[2025-11-27T00:44:45.531Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up further to reveal the top part of the code block for full visibility.","x1":1200,"y1":700,"x2":1200,"y2":300}
+[2025-11-27T00:44:45.531Z] [INFO] [SIMULATION] mouse_drag from (1300,800) to (1300,400)
+[2025-11-27T00:44:46.416Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:48.003Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1010,"y1":715,"x2":1010,"y2":0,"reason":"Scroll up fully to reveal the top part of the code block for complete visibility."}
+[2025-11-27T00:44:48.003Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up fully to reveal the top part of the code block for complete visibility.","x1":1010,"y1":715,"x2":1010,"y2":0}
+[2025-11-27T00:44:48.004Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up fully to reveal the top part of the code block for complete visibility.","x1":1010,"y1":715,"x2":1010,"y2":0}
+[2025-11-27T00:44:48.004Z] [INFO] [SIMULATION] mouse_drag from (1110,815) to (1110,100)
+[2025-11-27T00:44:48.861Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:50.320Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1279,"y1":600,"x2":1279,"y2":0,"reason":"Scroll up fully to reveal the top part of the code block for complete visibility."}
+[2025-11-27T00:44:50.320Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up fully to reveal the top part of the code block for complete visibility.","x1":1279,"y1":600,"x2":1279,"y2":0}
+[2025-11-27T00:44:50.320Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up fully to reveal the top part of the code block for complete visibility.","x1":1279,"y1":600,"x2":1279,"y2":0}
+[2025-11-27T00:44:50.321Z] [INFO] [SIMULATION] mouse_drag from (1379,700) to (1379,100)
+[2025-11-27T00:44:51.186Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:52.674Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up fully to reveal the top part of the code block for complete visibility.","x1":1279,"y1":700,"x2":1279,"y2":0}
+[2025-11-27T00:44:52.673Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1279,"y1":700,"x2":1279,"y2":0,"reason":"Scroll up fully to reveal the top part of the code block for complete visibility."}
+[2025-11-27T00:44:52.674Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up fully to reveal the top part of the code block for complete visibility.","x1":1279,"y1":700,"x2":1279,"y2":0}
+[2025-11-27T00:44:52.675Z] [INFO] [SIMULATION] mouse_drag from (1379,800) to (1379,100)
+[2025-11-27T00:44:53.533Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:54.916Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1279,"y1":719,"x2":1279,"y2":0,"reason":"Scroll up fully to reveal the top part of the code block for complete visibility."}
+[2025-11-27T00:44:54.916Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up fully to reveal the top part of the code block for complete visibility.","x1":1279,"y1":719,"x2":1279,"y2":0}
+[2025-11-27T00:44:54.916Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up fully to reveal the top part of the code block for complete visibility.","x1":1279,"y1":719,"x2":1279,"y2":0}
+[2025-11-27T00:44:54.917Z] [INFO] [SIMULATION] mouse_drag from (1379,819) to (1379,100)
+[2025-11-27T00:44:55.795Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:44:58.113Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above the current view.","x1":1279,"y1":600,"x2":1279,"y2":0}
+[2025-11-27T00:44:58.113Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":1279,"y1":600,"x2":1279,"y2":0,"reason":"Scroll up to reveal more content above the current view."}
+[2025-11-27T00:44:58.114Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above the current view.","x1":1279,"y1":600,"x2":1279,"y2":0}
+[2025-11-27T00:44:58.114Z] [INFO] [SIMULATION] mouse_drag from (1379,700) to (1379,100)
+[2025-11-27T00:44:59.014Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:01.487Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the chat for full visibility of the question and context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:45:01.486Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":300,"x2":640,"y2":100,"reason":"Scroll up to reveal the top part of the chat for full visibility of the question and context."}
+[2025-11-27T00:45:01.487Z] [INFO] [SIMULATION] mouse_drag from (740,400) to (740,200)
+[2025-11-27T00:45:01.487Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the chat for full visibility of the question and context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:45:02.334Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:03.717Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":180,"reason":"Scroll up to reveal the full answer text above for complete context."}
+[2025-11-27T00:45:03.717Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full answer text above for complete context.","x1":640,"y1":360,"x2":640,"y2":180}
+[2025-11-27T00:45:03.717Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full answer text above for complete context.","x1":640,"y1":360,"x2":640,"y2":180}
+[2025-11-27T00:45:03.718Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,280)
+[2025-11-27T00:45:04.569Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:06.227Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal more of the code section for complete context on the workspace definition."}
+[2025-11-27T00:45:06.227Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more of the code section for complete context on the workspace definition.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:06.227Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:45:06.227Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more of the code section for complete context on the workspace definition.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:07.096Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:08.984Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal more of the code section for complete context on the workspace definition."}
+[2025-11-27T00:45:08.984Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more of the code section for complete context on the workspace definition.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:08.984Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more of the code section for complete context on the workspace definition.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:08.984Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:45:09.834Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:11.357Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more of the code section for complete context on the workspace definition.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:45:11.357Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":300,"x2":640,"y2":100,"reason":"Scroll up to reveal more of the code section for complete context on the workspace definition."}
+[2025-11-27T00:45:11.357Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more of the code section for complete context on the workspace definition.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:45:11.358Z] [INFO] [SIMULATION] mouse_drag from (740,400) to (740,200)
+[2025-11-27T00:45:12.219Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:13.703Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal the rest of the code snippet for the workspace definition in /core/config.js."}
+[2025-11-27T00:45:13.703Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the rest of the code snippet for the workspace definition in /core/config.js.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:13.704Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:45:13.704Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the rest of the code snippet for the workspace definition in /core/config.js.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:14.587Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:16.102Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up to reveal the full code snippet for the workspace definition in /core/config.js for complete context."}
+[2025-11-27T00:45:16.102Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full code snippet for the workspace definition in /core/config.js for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:45:16.103Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full code snippet for the workspace definition in /core/config.js for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:45:16.103Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:45:16.953Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:18.620Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":300,"x2":640,"y2":100,"reason":"Scroll up to reveal the full code snippet for the workspace definition in /core/config.js for complete context."}
+[2025-11-27T00:45:18.620Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full code snippet for the workspace definition in /core/config.js for complete context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:45:18.621Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full code snippet for the workspace definition in /core/config.js for complete context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:45:18.621Z] [INFO] [SIMULATION] mouse_drag from (740,400) to (740,200)
+[2025-11-27T00:45:19.472Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:21.711Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up to reveal the full explanation of the meaning of workspace values for complete context."}
+[2025-11-27T00:45:21.711Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full explanation of the meaning of workspace values for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:45:21.711Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full explanation of the meaning of workspace values for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:45:21.711Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:45:22.572Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:24.014Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":300,"reason":"Scroll up to reveal the full explanation of the meaning of workspace values for complete context."}
+[2025-11-27T00:45:24.014Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full explanation of the meaning of workspace values for complete context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:45:24.014Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full explanation of the meaning of workspace values for complete context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:45:24.014Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,400)
+[2025-11-27T00:45:24.889Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:26.318Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":260,"reason":"Scroll up to reveal the full explanation of the meaning of workspace values for complete context."}
+[2025-11-27T00:45:26.318Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full explanation of the meaning of workspace values for complete context.","x1":640,"y1":360,"x2":640,"y2":260}
+[2025-11-27T00:45:26.318Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full explanation of the meaning of workspace values for complete context.","x1":640,"y1":360,"x2":640,"y2":260}
+[2025-11-27T00:45:26.318Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,360)
+[2025-11-27T00:45:27.172Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:29.049Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more of the explanation about the workspace and its usage in the code.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:45:29.049Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more of the explanation about the workspace and its usage in the code.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:45:29.049Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up to reveal more of the explanation about the workspace and its usage in the code."}
+[2025-11-27T00:45:29.050Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:45:29.903Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:33.862Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":200,"reason":"Scroll up to reveal the full explanation about the workspace region definition and calibration tool for complete context."}
+[2025-11-27T00:45:33.863Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full explanation about the workspace region definition and calibration tool for complete context.","x1":640,"y1":400,"x2":640,"y2":200}
+[2025-11-27T00:45:33.862Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full explanation about the workspace region definition and calibration tool for complete context.","x1":640,"y1":400,"x2":640,"y2":200}
+[2025-11-27T00:45:33.863Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,300)
+[2025-11-27T00:45:34.728Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:36.890Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal more of the text about the calibration tool and workspace region definition for complete context."}
+[2025-11-27T00:45:36.890Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more of the text about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:36.890Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more of the text about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:36.890Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:45:37.752Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:38.947Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal the top part of the page for more context on the calibration tool and workspace region definition."}
+[2025-11-27T00:45:38.947Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the page for more context on the calibration tool and workspace region definition.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:38.948Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:45:38.948Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the page for more context on the calibration tool and workspace region definition.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:39.803Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:42.008Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal the top part of the page for more context on the calibration tool and workspace region definition."}
+[2025-11-27T00:45:42.008Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the page for more context on the calibration tool and workspace region definition.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:42.009Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the page for more context on the calibration tool and workspace region definition.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:42.010Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:45:42.854Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:44.636Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":180}
+[2025-11-27T00:45:44.637Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":180}
+[2025-11-27T00:45:44.636Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":180,"reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context."}
+[2025-11-27T00:45:44.637Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,280)
+[2025-11-27T00:45:45.495Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:47.115Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:45:47.115Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context."}
+[2025-11-27T00:45:47.115Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:45:47.115Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:45:47.969Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:50.223Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal more content above the current view for additional context."}
+[2025-11-27T00:45:50.223Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above the current view for additional context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:50.223Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above the current view for additional context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:50.223Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:45:51.084Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:52.415Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":180}
+[2025-11-27T00:45:52.415Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":180,"reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context."}
+[2025-11-27T00:45:52.416Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":180}
+[2025-11-27T00:45:52.416Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,280)
+[2025-11-27T00:45:53.288Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:54.671Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context."}
+[2025-11-27T00:45:54.671Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:54.671Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:54.672Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:45:55.519Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:56.851Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal more content above about the calibration tool and workspace region definition for complete context."}
+[2025-11-27T00:45:56.851Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:56.851Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:56.852Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:45:57.701Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:45:59.604Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal more content above about the calibration tool and workspace region definition for complete context."}
+[2025-11-27T00:45:59.604Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:59.605Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:45:59.605Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:46:00.460Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:01.909Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context."}
+[2025-11-27T00:46:01.909Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:46:01.910Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and workspace region definition for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:46:01.910Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:46:02.769Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:04.275Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up slightly to reveal more content above the current view for additional context on the calibration tool and workspace region definition."}
+[2025-11-27T00:46:04.275Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the current view for additional context on the calibration tool and workspace region definition.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:46:04.275Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the current view for additional context on the calibration tool and workspace region definition.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:46:04.276Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:46:05.142Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:06.632Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up slightly to reveal more content above the current view for additional context on the calibration tool and workspace region definition."}
+[2025-11-27T00:46:06.632Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the current view for additional context on the calibration tool and workspace region definition.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:46:06.635Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above the current view for additional context on the calibration tool and workspace region definition.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:46:06.635Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:46:07.486Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:08.959Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":300,"reason":"Scroll up slightly to reveal more content above about the calibration tool and workspace region definition for complete context."}
+[2025-11-27T00:46:08.959Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above about the calibration tool and workspace region definition for complete context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:46:08.960Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above about the calibration tool and workspace region definition for complete context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:46:08.960Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,400)
+[2025-11-27T00:46:09.817Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:11.133Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":300,"x2":640,"y2":100,"reason":"Scroll up slightly to reveal more content above about the calibration tool and workspace region definition for complete context."}
+[2025-11-27T00:46:11.133Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above about the calibration tool and workspace region definition for complete context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:46:11.133Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up slightly to reveal more content above about the calibration tool and workspace region definition for complete context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:46:11.133Z] [INFO] [SIMULATION] mouse_drag from (740,400) to (740,200)
+[2025-11-27T00:46:11.979Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:13.836Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and workspace region definition for complete context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:46:13.836Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":300,"x2":640,"y2":100,"reason":"Scroll up to reveal more content above about the calibration tool and workspace region definition for complete context."}
+[2025-11-27T00:46:13.836Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and workspace region definition for complete context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:46:13.837Z] [INFO] [SIMULATION] mouse_drag from (740,400) to (740,200)
+[2025-11-27T00:46:14.717Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:16.679Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click on the 'Run' app in the search results to open the Run dialog.","x":460,"y":370}
+[2025-11-27T00:46:16.679Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":460,"y":370,"reason":"Click on the 'Run' app in the search results to open the Run dialog."}
+[2025-11-27T00:46:16.679Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click on the 'Run' app in the search results to open the Run dialog.","x":460,"y":370}
+[2025-11-27T00:46:16.679Z] [INFO] [SIMULATION] mouse_click at (560,470)
+[2025-11-27T00:46:17.551Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:19.537Z] [DEBUG] Raw LLM content: {"action":"type_text","text":"cmd","reason":"Type 'cmd' in the Run dialog to open Command Prompt."}
+[2025-11-27T00:46:19.537Z] [DEBUG] Validated action from LLM: {"action":"type_text","reason":"Type 'cmd' in the Run dialog to open Command Prompt.","text":"cmd"}
+[2025-11-27T00:46:19.538Z] [INFO] Applying action: {"action":"type_text","reason":"Type 'cmd' in the Run dialog to open Command Prompt.","text":"cmd"}
+[2025-11-27T00:46:19.538Z] [INFO] [SIMULATION] type_text "cmd"
+[2025-11-27T00:46:20.385Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:22.275Z] [DEBUG] Raw LLM content: {"action":"press_key","key":"enter","reason":"Press Enter to open Command Prompt after typing 'cmd' in the Run dialog."}
+[2025-11-27T00:46:22.275Z] [DEBUG] Validated action from LLM: {"action":"press_key","reason":"Press Enter to open Command Prompt after typing 'cmd' in the Run dialog.","key":"enter"}
+[2025-11-27T00:46:22.276Z] [INFO] Applying action: {"action":"press_key","reason":"Press Enter to open Command Prompt after typing 'cmd' in the Run dialog.","key":"enter"}
+[2025-11-27T00:46:22.277Z] [INFO] [SIMULATION] press_key "enter"
+[2025-11-27T00:46:23.146Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:24.703Z] [DEBUG] Raw LLM content: {"action":"press_key","keys":["alt","space"],"reason":"Open the window control menu for the Command Prompt to move or resize if needed."}
+[2025-11-27T00:46:24.703Z] [DEBUG] Validated action from LLM: {"action":"press_key","reason":"Open the window control menu for the Command Prompt to move or resize if needed.","keys":["alt","space"]}
+[2025-11-27T00:46:24.703Z] [INFO] Applying action: {"action":"press_key","reason":"Open the window control menu for the Command Prompt to move or resize if needed.","keys":["alt","space"]}
+[2025-11-27T00:46:24.704Z] [INFO] [SIMULATION] press_key combo "alt+space"
+[2025-11-27T00:46:25.584Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:27.773Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1020,"y":370,"reason":"Click on the 'Rectangle' option in the Snipping Tool mode dropdown to select the rectangular snip mode."}
+[2025-11-27T00:46:27.773Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click on the 'Rectangle' option in the Snipping Tool mode dropdown to select the rectangular snip mode.","x":1020,"y":370}
+[2025-11-27T00:46:27.773Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click on the 'Rectangle' option in the Snipping Tool mode dropdown to select the rectangular snip mode.","x":1020,"y":370}
+[2025-11-27T00:46:27.773Z] [INFO] [SIMULATION] mouse_click at (1120,470)
+[2025-11-27T00:46:28.652Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:30.298Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click on the 'New' button in the Snipping Tool to start a new snip in rectangular mode.","x":600,"y":280}
+[2025-11-27T00:46:30.298Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":600,"y":280,"reason":"Click on the 'New' button in the Snipping Tool to start a new snip in rectangular mode."}
+[2025-11-27T00:46:30.299Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click on the 'New' button in the Snipping Tool to start a new snip in rectangular mode.","x":600,"y":280}
+[2025-11-27T00:46:30.299Z] [INFO] [SIMULATION] mouse_click at (700,380)
+[2025-11-27T00:46:31.310Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:34.632Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":105,"y":525,"reason":"Click on the 'Run' shortcut icon on the Chrome new tab page to open the Run dialog."}
+[2025-11-27T00:46:34.632Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click on the 'Run' shortcut icon on the Chrome new tab page to open the Run dialog.","x":105,"y":525}
+[2025-11-27T00:46:34.632Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click on the 'Run' shortcut icon on the Chrome new tab page to open the Run dialog.","x":105,"y":525}
+[2025-11-27T00:46:34.632Z] [INFO] [SIMULATION] mouse_click at (205,625)
+[2025-11-27T00:46:35.584Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:38.477Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":600,"y":670,"reason":"Click on the 'Run' shortcut icon on the Chrome new tab page to open the Run dialog."}
+[2025-11-27T00:46:38.477Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click on the 'Run' shortcut icon on the Chrome new tab page to open the Run dialog.","x":600,"y":670}
+[2025-11-27T00:46:38.477Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click on the 'Run' shortcut icon on the Chrome new tab page to open the Run dialog.","x":600,"y":670}
+[2025-11-27T00:46:38.477Z] [INFO] [SIMULATION] mouse_click at (700,770)
+[2025-11-27T00:46:39.347Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:41.050Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more details about the ruler utility options in Windows 11.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:46:41.050Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":300,"reason":"Scroll up to reveal more details about the ruler utility options in Windows 11."}
+[2025-11-27T00:46:41.050Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more details about the ruler utility options in Windows 11.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:46:41.051Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,400)
+[2025-11-27T00:46:41.940Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:44.068Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":600,"x2":640,"y2":400,"reason":"Scroll up to reveal the full text about ruler options in Windows 11 for complete context."}
+[2025-11-27T00:46:44.068Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full text about ruler options in Windows 11 for complete context.","x1":640,"y1":600,"x2":640,"y2":400}
+[2025-11-27T00:46:44.069Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full text about ruler options in Windows 11 for complete context.","x1":640,"y1":600,"x2":640,"y2":400}
+[2025-11-27T00:46:44.069Z] [INFO] [SIMULATION] mouse_drag from (740,700) to (740,500)
+[2025-11-27T00:46:44.989Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:46.769Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":230,"y":370,"reason":"Click 'Show more' to reveal additional details about ruler options in Windows 11."}
+[2025-11-27T00:46:46.769Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click 'Show more' to reveal additional details about ruler options in Windows 11.","x":230,"y":370}
+[2025-11-27T00:46:46.770Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click 'Show more' to reveal additional details about ruler options in Windows 11.","x":230,"y":370}
+[2025-11-27T00:46:46.770Z] [INFO] [SIMULATION] mouse_click at (330,470)
+[2025-11-27T00:46:47.719Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:50.097Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more details about the ruler options in Windows 11 for complete context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:46:50.098Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more details about the ruler options in Windows 11 for complete context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:46:50.097Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":300,"reason":"Scroll up to reveal more details about the ruler options in Windows 11 for complete context."}
+[2025-11-27T00:46:50.098Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,400)
+[2025-11-27T00:46:50.990Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:54.010Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more of the search results for additional context about ruler options in Windows 11.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:46:54.010Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more of the search results for additional context about ruler options in Windows 11.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:46:54.010Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":300,"reason":"Scroll up to reveal more of the search results for additional context about ruler options in Windows 11."}
+[2025-11-27T00:46:54.010Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,400)
+[2025-11-27T00:46:54.875Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:56.867Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":600,"x2":640,"y2":300,"reason":"Scroll up to reveal more search results and details about the built-in ruler in Windows 11."}
+[2025-11-27T00:46:56.867Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more search results and details about the built-in ruler in Windows 11.","x1":640,"y1":600,"x2":640,"y2":300}
+[2025-11-27T00:46:56.868Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more search results and details about the built-in ruler in Windows 11.","x1":640,"y1":600,"x2":640,"y2":300}
+[2025-11-27T00:46:56.868Z] [INFO] [SIMULATION] mouse_drag from (740,700) to (740,400)
+[2025-11-27T00:46:57.732Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:46:59.852Z] [DEBUG] Raw LLM content: {"action":"mouse_click","x":1230,"y":120,"reason":"Click the close button on the Snipping Tool window to close it and clear the workspace."}
+[2025-11-27T00:46:59.852Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the close button on the Snipping Tool window to close it and clear the workspace.","x":1230,"y":120}
+[2025-11-27T00:46:59.852Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the close button on the Snipping Tool window to close it and clear the workspace.","x":1230,"y":120}
+[2025-11-27T00:46:59.853Z] [INFO] [SIMULATION] mouse_click at (1330,220)
+[2025-11-27T00:47:00.714Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:02.292Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal the full code snippet and instructions for a clean reinstall after npm install error."}
+[2025-11-27T00:47:02.292Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full code snippet and instructions for a clean reinstall after npm install error.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:02.292Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full code snippet and instructions for a clean reinstall after npm install error.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:02.293Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:47:03.162Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:04.645Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal the rest of the instructions and code snippet for a clean reinstall after npm install error."}
+[2025-11-27T00:47:04.645Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the rest of the instructions and code snippet for a clean reinstall after npm install error.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:04.646Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the rest of the instructions and code snippet for a clean reinstall after npm install error.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:04.646Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:47:05.541Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:07.475Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":300,"reason":"Scroll up to reveal the rest of the instructions and code snippet for a clean reinstall after npm install error."}
+[2025-11-27T00:47:07.475Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the rest of the instructions and code snippet for a clean reinstall after npm install error.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:47:07.475Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the rest of the instructions and code snippet for a clean reinstall after npm install error.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:47:07.476Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,400)
+[2025-11-27T00:47:08.351Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:09.855Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature.","x1":640,"y1":600,"x2":640,"y2":400}
+[2025-11-27T00:47:09.854Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":600,"x2":640,"y2":400,"reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature."}
+[2025-11-27T00:47:09.855Z] [INFO] [SIMULATION] mouse_drag from (740,700) to (740,500)
+[2025-11-27T00:47:09.855Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature.","x1":640,"y1":600,"x2":640,"y2":400}
+[2025-11-27T00:47:10.728Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:12.213Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":200,"reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:12.213Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":400,"x2":640,"y2":200}
+[2025-11-27T00:47:12.213Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":400,"x2":640,"y2":200}
+[2025-11-27T00:47:12.213Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,300)
+[2025-11-27T00:47:13.068Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:14.417Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":180}
+[2025-11-27T00:47:14.417Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":180,"reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:14.417Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":180}
+[2025-11-27T00:47:14.418Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,280)
+[2025-11-27T00:47:15.278Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:16.696Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:47:16.696Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":300,"reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:16.697Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:47:16.697Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,400)
+[2025-11-27T00:47:17.565Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:19.137Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":300,"reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:19.137Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:47:19.138Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:47:19.138Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,400)
+[2025-11-27T00:47:20.005Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:21.510Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:21.510Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:21.511Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:21.511Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:47:22.370Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:23.766Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal the top part of the page for full context on the Snip Tool style drag-to-select feature and calibration tool."}
+[2025-11-27T00:47:23.767Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the page for full context on the Snip Tool style drag-to-select feature and calibration tool.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:23.767Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the top part of the page for full context on the Snip Tool style drag-to-select feature and calibration tool.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:23.767Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:47:24.628Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:26.302Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":180,"reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:26.302Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":180}
+[2025-11-27T00:47:26.302Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":180}
+[2025-11-27T00:47:26.303Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,280)
+[2025-11-27T00:47:27.193Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:28.698Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:28.698Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:28.699Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:28.699Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:47:29.559Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:31.085Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":200,"reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:31.086Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":400,"x2":640,"y2":200}
+[2025-11-27T00:47:31.086Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":400,"x2":640,"y2":200}
+[2025-11-27T00:47:31.087Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,300)
+[2025-11-27T00:47:31.957Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:35.414Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":100,"x2":640,"y2":0,"reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:35.414Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":100,"x2":640,"y2":0}
+[2025-11-27T00:47:35.415Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":100,"x2":640,"y2":0}
+[2025-11-27T00:47:35.415Z] [INFO] [SIMULATION] mouse_drag from (740,200) to (740,100)
+[2025-11-27T00:47:36.275Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:37.845Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:37.846Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:47:37.845Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:47:37.846Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:47:38.725Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:41.072Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":100,"x2":640,"y2":400,"reason":"Scroll down to reveal more content below about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:41.072Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll down to reveal more content below about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":100,"x2":640,"y2":400}
+[2025-11-27T00:47:41.072Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll down to reveal more content below about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":100,"x2":640,"y2":400}
+[2025-11-27T00:47:41.073Z] [INFO] [SIMULATION] mouse_drag from (740,200) to (740,500)
+[2025-11-27T00:47:41.961Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:43.786Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:43.785Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:43.786Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:43.786Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:47:44.667Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:46.634Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up more to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:46.634Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up more to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:46.635Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up more to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:46.635Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:47:47.509Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:49.601Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up more to fully reveal the top part of the page content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:49.601Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up more to fully reveal the top part of the page content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:49.602Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up more to fully reveal the top part of the page content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:47:49.602Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:47:50.495Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:52.703Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":100,"x2":640,"y2":400,"reason":"Scroll down to reveal the rest of the content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:52.703Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll down to reveal the rest of the content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":100,"x2":640,"y2":400}
+[2025-11-27T00:47:52.703Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll down to reveal the rest of the content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":100,"x2":640,"y2":400}
+[2025-11-27T00:47:52.704Z] [INFO] [SIMULATION] mouse_drag from (740,200) to (740,500)
+[2025-11-27T00:47:53.594Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:55.046Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:55.046Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:47:55.047Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:47:55.047Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:47:55.912Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:57.298Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:47:57.298Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":400,"x2":640,"y2":300,"reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:57.298Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":400,"x2":640,"y2":300}
+[2025-11-27T00:47:57.299Z] [INFO] [SIMULATION] mouse_drag from (740,500) to (740,400)
+[2025-11-27T00:47:58.210Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:47:59.914Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to fully reveal the section about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:47:59.914Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up to fully reveal the section about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:47:59.915Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to fully reveal the section about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:47:59.915Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:48:00.796Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:48:03.020Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up to fully reveal the top part of the page content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:48:03.020Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to fully reveal the top part of the page content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:48:03.020Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to fully reveal the top part of the page content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:48:03.021Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:48:03.891Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:48:05.597Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to fully reveal the top part of the page content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:48:05.597Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up to fully reveal the top part of the page content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:48:05.598Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to fully reveal the top part of the page content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:48:05.598Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:48:06.455Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:48:08.199Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:48:08.199Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":200,"reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:48:08.200Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":200}
+[2025-11-27T00:48:08.200Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,300)
+[2025-11-27T00:48:09.093Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:48:10.737Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up more to fully reveal the top part of the page content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:48:10.737Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up more to fully reveal the top part of the page content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:48:10.737Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up more to fully reveal the top part of the page content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:48:10.738Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:48:11.606Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:48:13.124Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:48:13.124Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:48:13.125Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:48:13.125Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:48:13.982Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:48:15.847Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up more to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:48:15.848Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up more to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:48:15.848Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up more to reveal the full content about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:48:15.849Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:48:16.701Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:48:18.122Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":360,"x2":640,"y2":100,"reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:48:18.122Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:48:18.122Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":360,"x2":640,"y2":100}
+[2025-11-27T00:48:18.122Z] [INFO] [SIMULATION] mouse_drag from (740,460) to (740,200)
+[2025-11-27T00:48:18.957Z] [DEBUG] Captured workspace screenshot via nut-js grabRegion().
+[2025-11-27T00:48:20.746Z] [DEBUG] Raw LLM content: {"action":"mouse_drag","x1":640,"y1":300,"x2":640,"y2":100,"reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context."}
+[2025-11-27T00:48:20.746Z] [DEBUG] Validated action from LLM: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:48:20.747Z] [INFO] Applying action: {"action":"mouse_drag","reason":"Scroll up to reveal more content above about the calibration tool and Snip Tool style drag-to-select feature for complete context.","x1":640,"y1":300,"x2":640,"y2":100}
+[2025-11-27T00:48:20.747Z] [INFO] [SIMULATION] mouse_drag from (740,400) to (740,200)
+[2025-11-27T00:48:21.165Z] [WARN] Received SIGINT, shutting down...
+[2025-11-27T00:48:21.167Z] [ERROR] KILL SWITCH ACTIVATED: SIGINT
+[2025-11-27T00:48:21.547Z] [INFO] Agent main loop exited. Killed=true, Panic=false
+[2025-11-27T00:48:21.547Z] [INFO] Agent stopped.

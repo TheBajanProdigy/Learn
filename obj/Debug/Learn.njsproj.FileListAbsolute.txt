@@ -1,0 +1,3 @@
+C:\Users\Timothy Best\source\repos\Learn\Learn\obj\Debug\Learn.njsproj.AssemblyReference.cache
+C:\Users\Timothy Best\source\repos\Learn\Learn\obj\Debug\Learn.njsproj.CoreCompileInputs.cache
+C:\Users\Timothy Best\source\repos\Learn\Learn\bin\Microsoft.NodejsTools.WebRole.dll

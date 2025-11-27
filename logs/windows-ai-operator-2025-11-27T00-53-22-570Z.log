@@ -1,0 +1,9 @@
+[2025-11-27T00:53:23.815Z] [INFO] Booting Windows AI Operator...
+[2025-11-27T00:53:23.816Z] [INFO] SafetyManager: Kill switch and watchdog initialized.
+[2025-11-27T00:53:23.817Z] [INFO] Workspace: x=0, y=0, width=1920, height=1080
+[2025-11-27T00:53:23.818Z] [INFO] Agent started in mode="control", simulation="false"
+[2025-11-27T00:53:23.819Z] [ERROR] Error capturing workspace screenshot: {}
+[2025-11-27T00:53:23.819Z] [ERROR] Error in main loop: {}
+[2025-11-27T00:53:23.819Z] [ERROR] PANIC STATE ENTERED: Error in main loop
+[2025-11-27T00:53:23.820Z] [INFO] Agent main loop exited. Killed=false, Panic=true
+[2025-11-27T00:53:23.820Z] [INFO] Agent stopped.

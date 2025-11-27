@@ -1,0 +1,8 @@
+[2025-11-27T10:22:42.652Z] [INFO] Booting Windows AI Operator...
+[2025-11-27T10:22:42.656Z] [INFO] Workspace: x=0, y=0, width=1920, height=1200
+[2025-11-27T10:22:42.662Z] [INFO] SafetyManager: Kill switch and watchdog initialized.
+[2025-11-27T10:22:42.663Z] [INFO] Goal UI listening at http://localhost:3001
+[2025-11-27T10:22:42.665Z] [INFO] Agent started in mode="control", simulation="false"
+[2025-11-27T10:22:42.665Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:22:43.233Z] [INFO] Workspace: 1920x1200 (highlighted once)
+[2025-11-27T10:22:43.480Z] [DEBUG] Captured screenshot, deciding next action...

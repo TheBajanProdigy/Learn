@@ -1,0 +1,44 @@
+[2025-11-27T10:30:18.685Z] [INFO] Booting Windows AI Operator...
+[2025-11-27T10:30:18.685Z] [INFO] Workspace: x=0, y=0, width=1920, height=1200
+[2025-11-27T10:30:18.690Z] [INFO] SafetyManager: Kill switch and watchdog initialized.
+[2025-11-27T10:30:18.690Z] [INFO] Goal UI listening at http://localhost:3001
+[2025-11-27T10:30:18.692Z] [INFO] Agent started in mode="control", simulation="false"
+[2025-11-27T10:30:18.692Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:30:19.226Z] [INFO] Workspace: 1920x1200 (highlighted once)
+[2025-11-27T10:30:19.425Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:30:24.486Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_click",
+  "x": 1110,
+  "y": 720,
+  "reason": "Click the 'Connect' button on the Remote Desktop Connection window to initiate the connection."
+}
+[2025-11-27T10:30:24.487Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Connect' button on the Remote Desktop Connection window to initiate the connection.","x":1110,"y":720}
+[2025-11-27T10:30:24.487Z] [INFO] Applying action: {"action":"mouse_click","reason":"Click the 'Connect' button on the Remote Desktop Connection window to initiate the connection.","x":1110,"y":720}
+[2025-11-27T10:30:24.487Z] [DEBUG] LLM decided action: {"action":"mouse_click","reason":"Click the 'Connect' button on the Remote Desktop Connection window to initiate the connection.","x":1110,"y":720}
+[2025-11-27T10:30:24.488Z] [INFO] [EXECUTE] mouse_click at (1110,720)
+[2025-11-27T10:30:24.878Z] [INFO] wait 100ms
+[2025-11-27T10:30:25.191Z] [INFO] Loaded cursor template "arrow.png" (64x61)
+[2025-11-27T10:30:25.192Z] [ERROR] Error during cursor detection: Expected positive integer for width but received NaN of type number
+Error: Expected positive integer for width but received NaN of type number
+    at Object.invalidParameterError (C:\Users\Timothy Best\source\repos\Learn\Learn\node_modules\sharp\lib\is.js:110:59)
+    at Sharp.resize (C:\Users\Timothy Best\source\repos\Learn\Learn\node_modules\sharp\lib\resize.js:291:18)
+    at findCursorPosition (C:\Users\Timothy Best\source\repos\Learn\Learn\core\cursor.js:155:14)
+    at async Agent.applyAction (C:\Users\Timothy Best\source\repos\Learn\Learn\core\agent.js:212:36)
+    at async Agent.run (C:\Users\Timothy Best\source\repos\Learn\Learn\core\agent.js:45:17)
+    at async main (C:\Users\Timothy Best\source\repos\Learn\Learn\server.js:105:9)
+[2025-11-27T10:30:25.192Z] [WARN] Cursor not detected in verification shot.
+[2025-11-27T10:30:26.005Z] [DEBUG] Agent loop tick start
+[2025-11-27T10:30:26.202Z] [DEBUG] Captured screenshot, deciding next action...
+[2025-11-27T10:30:29.913Z] [WARN] Received SIGINT, shutting down...
+[2025-11-27T10:30:29.913Z] [ERROR] KILL SWITCH ACTIVATED: SIGINT
+[2025-11-27T10:30:31.470Z] [DEBUG] Raw LLM content: {
+  "action": "mouse_click",
+  "x": 1065,
+  "y": 675,
+  "reason": "Click the 'Connect' button on the Remote Desktop Connection window to initiate the connection."
+}
+[2025-11-27T10:30:31.470Z] [DEBUG] Validated action from LLM: {"action":"mouse_click","reason":"Click the 'Connect' button on the Remote Desktop Connection window to initiate the connection.","x":1065,"y":675}
+[2025-11-27T10:30:31.470Z] [DEBUG] LLM decided action: {"action":"mouse_click","reason":"Click the 'Connect' button on the Remote Desktop Connection window to initiate the connection.","x":1065,"y":675}
+[2025-11-27T10:30:31.470Z] [WARN] applyAction called but system is killed.
+[2025-11-27T10:30:32.275Z] [INFO] Agent main loop exited. Killed=true, Panic=false
+[2025-11-27T10:30:32.275Z] [INFO] Agent stopped.

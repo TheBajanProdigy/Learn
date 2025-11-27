@@ -1,0 +1,23 @@
+{
+  "name": "learn",
+  "version": "0.0.0",
+  "description": "Learn",
+  "main": "server.js",
+  "author": {
+    "name": ""
+  },
+  "devDependencies": {
+    "eslint": "^8.21.0"
+  },
+  "eslintConfig": {},
+  "dependencies": {
+    "@nut-tree-fork/nut-js": "^4.2.6",
+    "@tkomde/iohook": "^1.1.7",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "openai": "^6.9.1",
+    "robotjs": "^0.6.0",
+    "screenshot-desktop": "^1.15.3",
+    "sharp": "^0.34.5"
+  }
+}
